@@ -3040,7 +3040,7 @@ Year：该皮肤所属的年份（当前仅面向巅峰时装）
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 
-	<Skin ID="889" MonID="3311" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="18" Name="曙光星律·圣光灵神" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114183">
+	<Skin ID="889" MonID="3311" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="18" Name="曙光星律·圣光灵神" >
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 
@@ -3048,19 +3048,27 @@ Year：该皮肤所属的年份（当前仅面向巅峰时装）
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 
-	<Skin ID="891" MonID="4355" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="2" Name="日蚀·终末大天使" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114017">
+	<Skin ID="891" MonID="4355" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="2" Name="日蚀·终末大天使" >
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>
 
-	<Skin ID="892" MonID="4969" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="3" Name="星际信使·米铃娜" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114188">
+	<Skin ID="892" MonID="4969" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="3" Name="星际信使·米铃娜" >
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 
-	<Skin ID="893" MonID="3396" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="16" Name="夜宴余杯·潘多拉" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114190">
+	<Skin ID="893" MonID="3396" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="16" Name="夜宴余杯·潘多拉" >
 		<SkinKind ID="1" Type="2" LifeTime="0" SkinType="29"/>
 	</Skin>	
 	
-	<Skin ID="894" MonID="3613" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Name="茉蕊儿" Go="app/FinalActivityPanel" GoType="module" Jumptarget="2">
+	<Skin ID="894" MonID="3613" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Name="茉蕊儿" >
+		<SkinKind ID="1" Type="2" LifeTime="0"/>
+	</Skin>
+    
+    <Skin ID="895" MonID="4870" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="3" Name="谐声先知·康迪亚克" Go="app/FinalActivityPanel" GoType="module" Jumptarget="2">
+		<SkinKind ID="1" Type="2" LifeTime="0"/>
+	</Skin>
+    
+    <Skin ID="896" MonID="3847" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="3" Name="究梦旅人·天循" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114193">
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 

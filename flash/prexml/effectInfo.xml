@@ -2439,12 +2439,12 @@
 	<Effect id="2591" argsNum="2" info="未击败对手则恢复自身所有技能{0}点PP值且1回合内造成的攻击伤害提升{1}%" analyze="[sprite name=iconHit]未[color=#57c975]击败[/color]对手则恢复自身所有技能{0}点PP值且1回合内造成的[color=#52a5f2]攻击伤害[/color]提升{1}%"/>
 	<Effect id="2592" argsNum="2" info="未造成攻击伤害时附加{0}{1}值的固定伤害" param="4,0,0|2,1,1" analyze="[sprite name=iconHit]未造成[color=#52a5f2]攻击伤害[/color]时附加{0}{1}值的[color=#52a5f2]固定伤害[/color]"/>
 	<Effect id="2593" argsNum="0" info="技能无效时，消除对手回合类效果并令对手石化" analyze="[sprite name=iconInherent][color=#52a5f2]技能无效[/color]时，消除对手[color=#52a5f2]回合类效果[/color]并令对手[color=#57c975]石化[/color]"/>
-	<Effect id="2594" argsNum="0" info="战斗开始时，自身获得50只巫祖之眸" analyze="[sprite name=iconInherent]战斗开始时，自身获得50只[color=#f35555]巫祖之眸[/color]（boss有效）"/>
-	<Effect id="2595" argsNum="5" info="{0}%令对手{1}，未触发则吸取对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次" param="1,1,1" analyze="[sprite name=iconHit]{0}%令对手[color=#57c975]{1}[/color]，未触发则[color=#52a5f2]吸取[/color]对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次（boss有效）"/>
-	<Effect id="2596" argsNum="0" info="解除自身所处的异常状态并获得3回合嫉妒，每解除1种异常状态，额外获得1回合" analyze="[sprite name=iconHit]解除自身所处的异常状态并获得3回合[color=#f35555]嫉妒[/color]，每解除1种异常状态，额外获得1回合（boss有效）"/>
-	<Effect id="2597" argsNum="2" info="{0}回合内，自身{1}技能额外附加上回合自身执行过的异常状态附加效果对应的异常状态" param="15,1,1" analyze="[sprite name=iconHit]{0}回合内，自身{1}技能额外附加[color=#52a5f2]上回合[/color]自身执行过的[color=#57c975]异常状态[/color]附加效果对应的异常状态（boss有效）"/>
-	<Effect id="2598" argsNum="3" info="{0}回合内，自身每次受到固定伤害、百分比伤害后，{1}%令对手{2}" param="1,2,1" analyze="[sprite name=iconHit]{0}回合内，自身每次受到[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]后，{1}%令对手[color=#57c975]{2}[/color]（boss有效）"/>
-	<Effect id="2599" argsNum="0" info="自身位于场下时，为己方提供圣荷慰心支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果" analyze="[sprite name=iconInherent]自身位于场下时，为己方提供[color=#f35555]圣荷慰心[/color]支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果（boss有效）"/>
+	<Effect id="2594" argsNum="0" info="战斗开始时，自身获得50只巫祖之眸" analyze="[sprite name=iconInherent]战斗开始时，自身获得50只[color=#f35555]巫祖之眸[/color]"/>
+	<Effect id="2595" argsNum="5" info="{0}%令对手{1}，未触发则吸取对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次" param="1,1,1" analyze="[sprite name=iconHit]{0}%令对手[color=#57c975]{1}[/color]，未触发则[color=#52a5f2]吸取[/color]对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次"/>
+	<Effect id="2596" argsNum="0" info="解除自身所处的异常状态并获得3回合嫉妒，每解除1种异常状态，额外获得1回合" analyze="[sprite name=iconHit]解除自身所处的异常状态并获得3回合[color=#f35555]嫉妒[/color]，每解除1种异常状态，额外获得1回合"/>
+	<Effect id="2597" argsNum="2" info="{0}回合内，自身{1}技能额外附加上回合自身执行过的异常状态附加效果对应的异常状态" param="15,1,1" analyze="[sprite name=iconHit]{0}回合内，自身{1}技能额外附加[color=#52a5f2]上回合[/color]自身执行过的[color=#57c975]异常状态[/color]附加效果对应的异常状态"/>
+	<Effect id="2598" argsNum="3" info="{0}回合内，自身每次受到固定伤害、百分比伤害后，{1}%令对手{2}" param="1,2,1" analyze="[sprite name=iconHit]{0}回合内，自身每次受到[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]后，{1}%令对手[color=#57c975]{2}[/color]"/>
+	<Effect id="2599" argsNum="0" info="自身位于场下时，为己方提供圣荷慰心支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果" analyze="[sprite name=iconInherent]自身位于场下时，为己方提供[color=#f35555]圣荷慰心[/color]支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果"/>
 	<Effect id="2600" argsNum="0" info="若己方拥有起/承/转/合，则对应的为对手附加谋死A/B/C/D，对方存在对应的谋死且对手没有谋死时改为将对方的随机1种谋死转移至对手，若转移后对手拥有顺序最靠后的谋死，则自身触发己方拥有过的起、承、转中的己方效果" analyze="[sprite name=iconHit]若己方拥有[color=#f35555]起[/color]/[color=#f35555]承[/color]/[color=#f35555]转[/color]/[color=#f35555]合[/color]，则对应的为对手附加[color=#f35555]谋死A[/color]/[color=#f35555]B(583)[/color]/[color=#f35555]C(584)[/color]/[color=#f35555]D(585)[/color]，对方存在对应的谋死且对手没有谋死时改为将对方的随机1种谋死转移至对手，若转移后对手拥有顺序最靠后的谋死，则自身触发己方拥有过的[color=#f35555]起[/color]、[color=#f35555]承[/color]、[color=#f35555]转[/color]中的己方效果"/>
 	<Effect id="2601" argsNum="3" info="若对手当回合选择的技能威力{0}此技能，则{1}%令对手{2}" param="7,0,0|1,2,2" analyze="[sprite name=iconHit]若对手当回合选择的技能威力[color=#57c975]{0}[/color]此技能，则{1}%令对手[color=#57c975]{2}[/color]"/>
 	<Effect id="2602" argsNum="2" info="消除对手回合类效果，消除成功则令对手{0}，若对手回合类效果无法被消除则令对手{1}回合内无法行动" param="1,0,0" analyze="[sprite name=iconHit]消除对手[color=#52a5f2]回合类效果[/color]，消除成功则令对手[color=#57c975]{0}[/color]，若对手回合类效果无法被消除则令对手{1}回合内无法行动"/>
@@ -2471,7 +2471,7 @@
 	<Effect id="2623" argsNum="3" info="{0}回合内自身使用{1}技能时使自身全属性+{2}" param="15,1,1" analyze="[sprite name=iconHit]{0}回合内自身使用{1}技能时使自身[color=#52a5f2]全属性[/color]+{2}"/>
 	<Effect id="2624" argsNum="0" info="获得1点洞天机，然后将自身的洞天机转化为等回合的变天机" analyze="[sprite name=iconHit]获得1点[color=#f35555]洞天机[/color]，然后将自身的[color=#f35555]洞天机[/color][color=#52a5f2]转化[/color]为等回合的[color=#f35555]变天机[/color]"/>
 	<Effect id="2625" argsNum="1" info="反转对手能力提升状态，反转成功则消除对手回合类效果，反转失败则消除对手能力提升状态，消除成功则对手下{0}次攻击技能无效" analyze="[sprite name=iconHit][color=#52a5f2]反转[/color]对手能力提升状态，反转成功则消除对手[color=#52a5f2]回合类效果[/color]，反转失败则消除对手能力提升状态，消除成功则对手下{0}次攻击技能无效"/>
-	<Effect id="2626" argsNum="0" info="对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系" analyze="[sprite name=iconHit]对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系"/>
+	<Effect id="2626" argsNum="0" info="对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系" analyze="[sprite name=iconInherent]对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系"/>
 	<Effect id="2627" argsNum="2" info="对手每有1级能力提升状态，附加对手最大体力{0}%的百分比伤害，最高{1}%" analyze="[sprite name=iconHit]对手每有1级能力提升状态，附加对手最大体力{0}%的[color=#52a5f2]百分比伤害[/color]，最高{1}%"/>
 	<Effect id="2628" argsNum="2" info="对手每有1级能力提升状态，下一次受到的攻击伤害减少{0}%，最高{1}%" analyze="[sprite name=iconHit]对手每有1级能力提升状态，下一次受到的[color=#52a5f2]攻击伤害[/color]减少{0}%，最高{1}%"/>
 	<Effect id="2629" argsNum="1" info="击败对手时，自身获得{0}点洞天机" analyze="[sprite name=iconHit]击败对手时，自身获得{0}点[color=#f35555]洞天机[/color]"/>
@@ -2480,6 +2480,10 @@
 
 
 
+	<Effect id="2631" argsNum="0" info="对手不处于能力下降状态时此技能先制+1" analyze="[sprite name=iconInherent]对手不处于能力下降状态时此[color=#52a5f2]技能先制[/color]+1"/>
+	<Effect id="2632" argsNum="4" info="未击败对手时，若对手当回合未使用技能则吸取对手所有技能{0}点PP，每溢出{1}点对手{2}回合内先制-{3}" analyze="[sprite name=iconHit]未[color=#57c975]击败[/color]对手时，若对手[color=#52a5f2]当回合[/color]未使用技能则[color=#52a5f2]吸取[/color]对手所有技能{0}点PP，每溢出{1}点对手{2}回合内[color=#52a5f2]先制[/color]-{3}"/>
+	<Effect id="2633" argsNum="0" info="此技能位于1/2/3/4号位时，自身获得冠绝火龙/冠绝飞龙/冠绝岩龙/冠绝冰龙神力" analyze="[sprite name=iconInherent]此技能位于1/2/3/4号位时，自身获得[color=#f35555]冠绝火龙神力[/color]/[color=#f35555]冠绝飞龙神力[/color]/[color=#f35555]冠绝岩龙神力[/color]/[color=#f35555]冠绝冰龙神力[/color]"/>
+	<Effect id="2634" argsNum="3" info="对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的攻击伤害后保留{2}点体力" analyze="[sprite name=iconHit]对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的[color=#52a5f2]攻击伤害[/color]后[color=#52a5f2]保留[/color]{2}点体力"/>
 	
  </root>
  <!--

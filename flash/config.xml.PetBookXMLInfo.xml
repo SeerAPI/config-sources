@@ -213,9 +213,9 @@ Desc:    刻印信息  tips的获得途径文字
 
 <Hotspot><!-- 本周热点 -->
 <item intro="全新精灵上线，快来看看吧！">
-      <place type= "0" ID="4970" ImageID= "4970" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <place type= "0" ID="4971" ImageID= "4971" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <place type= "0" ID="4972" ImageID= "4972" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+      <place type= "0" ID="4973" ImageID= "4973" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <!-- <place type= "0" ID="4971" ImageID= "4971" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
+	  <!-- <place type= "0" ID="4972" ImageID= "4972" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4962" ImageID= "4962" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4963" ImageID= "4963" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4806" ImageID= "4806" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -255,8 +255,8 @@ Desc:    刻印信息  tips的获得途径文字
       <place type= "0" ID="4641" ImageID= "4641" Label= "0"  Redirect="map|module" Go="1679;app/ValleyExpeditionHatchMainPanel"/>-->
 
 
-      <!-- <place type= "1" ID="892" monID="4969" ImageID= "1400892" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
-      <!-- <place type= "1" ID="893" monID="3396" ImageID= "1400893" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
+      <place type= "1" ID="895" monID="4870" ImageID= "1400895" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
+      <place type= "1" ID="896" monID="3847" ImageID= "1400896" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
 	  <!-- <place type= "1" ID="894" monID="3613" ImageID= "1400894" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "1" ID="882" monID="4353" ImageID= "1400882" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
       <!-- <place type= "1" ID="847" monID="4911" ImageID= "1400846" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -4349,7 +4349,7 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4045" DefName="灰栗" Type="飞行" Height="900" Weight="30" Features="灵格星系居民，善于思考和分析，在灰仔中有较高声望！" Redirect="map|module" Go="1431;app/MainLineTask_3349"/>
 	<Monster ID="4046" DefName="灰仔" Type="飞行" Height="900" Weight="30" Features="灵格星系居民，善良而团结，正处于一场逃亡中......" Redirect="map" Go="1431"/>
 	<Monster ID="4047" DefName="德拉蒙德" Type="地面" Height="900" Weight="30" Features="德拉蒙的超进化形态，轰鸣的钻头与贴身的铠甲让它无所不能！" Redirect="alarm" Go="仅限H5端SPT活动获得" jumptarget="56/3_1"/>
-	<Monster ID="4048" DefName="幻境界神" Type="机械 超能" Height="181" Weight="70" Features="幻境界皇的完全体，可以压缩空间产生超巨级能量，瞬间毁灭一切！" Redirect="map|module" Go="1432;app/S31GodOfPhantasmagoriaMainPanel"/>
+	<Monster ID="4048" DefName="幻境界神" Type="机械 超能" Height="181" Weight="70" Features="幻境界皇的完全体，可以压缩空间产生超巨级能量，瞬间毁灭一切！" Redirect="map|module" Go="1432;app/S31GodOfPhantasmagoriaMainPanel" Target="150160"/>
 	<Monster ID="4049" DefName="狸狸" Type="地面 战斗" Height="900" Weight="30" Features="狸狸是一只可爱的小水狸，抓鱼可是它的拿手本领！"/>
 	<Monster ID="4050" DefName="时空界神" Type="光 次元" Height="176" Weight="54" Features="时空界皇的完全体，于繁星万象间穿梭，于时空寰宇间游弋！" Redirect="map|module" Go="1432;app/S30GodOfTimeAndSpaceMainPanel"/>
 	<Monster ID="4051" DefName="TSP" Type="机械" Height="900" Weight="30" Features="金属的肤质散发着冰冷的气息，一款善于突袭的作战机器！" Redirect="map|module" Go="1433;app/MainLineTask_3351"/>
@@ -5272,6 +5272,7 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4970" DefName="托罗阿" Type="飞行" Height="239" Weight="76" Features="托罗阿是师澜的秘密精灵，据说很少有人见过它的样貌。很难想象那个彬彬有礼的祭司师澜拥有着这样一只杀手般的精灵。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1040"/>
 	<Monster ID="4971" DefName="黄月英" Type="暗影" Height="166" Weight="43" Features="才女黄月英，诸葛亮之妻，博览群书，集智于心，遍观天象，洞观玄机。"  Redirect="module" Go="app/FinalActivityPanel" Target="114191"/>
 	<Monster ID="4972" DefName="菲姆梅德" Type="暗影 神秘" Height="185" Weight="66" Features="2026年包月精灵，万象录之《剪接灵魂之人》。他是过去阿派罗尼亚的著名导演，对摄影有着独到的艺术造诣，只可惜没能导演出属于自己的结局。"  Redirect="module" Go="app/FinalActivityPanel" Target="121000"/>
+	<Monster ID="4973" DefName="师澜" Type="自然" Height="189" Weight="62" Features="师澜目前的职责是瓦伊图普的祭司，然而在前代塔普娜在世的时候，他是一名护卫，更早之前，他是海防队的队员。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1044"/>
 
 	
 	<Monster ID="4995" DefName="镇世神岳·玄武" Type="机械 地面" Height="380" Weight="1500" Features="玄武，帕诺的远古神兽、大地的守护者——他曾以伟岸之躯抵御世间最凶猛的灾厄，碎为戈拉后以钢铁新壳归来，仍在守护帕诺之夜。" Redirect="module" Go="app/FinalActivityPanel" Target="150145"/>

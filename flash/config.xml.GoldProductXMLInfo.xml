@@ -24285,4 +24285,16 @@
 	<item icon="" itemID="1728664" price="40" vip="1" type="0" productType="-1" malldiscount="0" productID="262901" name="付费扫荡地狱关卡（托罗阿）"></item>
 	<item icon="" itemID="1728665" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262902" name="购买获得托罗阿因子"></item>
 	<item icon="" itemID="1728666" price="798" vip="1" type="0" productType="-1" malldiscount="0" productID="262903" name="购买精灵【黄月英】"></item>
+	<item icon="" itemID="1728668" price="498" vip="1" type="0" productType="-1" malldiscount="0" productID="262904" name="购买皮肤：究梦旅人·天循道"></item>
+	<item icon="" itemID="1728669" price="398" vip="1" type="0" productType="-1" malldiscount="0" productID="262905" name="VIP特惠购买皮肤：究梦旅人·天循道"></item>
+	<item icon="" itemID="1728675" price="598" vip="1" type="0" productType="-1" malldiscount="0" productID="262906" name="至尊获得精灵【师澜】"></item>
+	<item icon="" itemID="1728676" price="30" vip="1" type="0" productType="-1" malldiscount="0" productID="262907" name="购买每日挑战次数（师澜）"></item>
+	<item icon="" itemID="1728677" price="20" vip="1" type="0" productType="-1" malldiscount="0" productID="262908" name="付费扫荡简单关卡（师澜）"></item>
+	<item icon="" itemID="1728678" price="30" vip="1" type="0" productType="-1" malldiscount="0" productID="262909" name="付费扫荡困难关卡（师澜）"></item>
+	<item icon="" itemID="1728679" price="40" vip="1" type="0" productType="-1" malldiscount="0" productID="262910" name="付费扫荡地狱关卡（师澜）"></item>
+	<item icon="" itemID="1728680" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262911" name="购买获得师澜因子"></item>
+	<item icon="" itemID="1728681" price="10" vip="1" type="0" productType="-1" malldiscount="0" productID="262912" name="购买活动次数"></item>
+	<item icon="" itemID="1728682" price="60" vip="1" type="0" productType="-1" malldiscount="0" productID="262913" name="英雄盛典礼包·一"></item>
+	<item icon="" itemID="1728683" price="660" vip="1" type="0" productType="-1" malldiscount="0" productID="262914" name="英雄盛典礼包·二"></item>
+	<item icon="" itemID="1728684" price="498" vip="1" type="0" productType="-1" malldiscount="0" productID="262915" name="钻石购买戾夜萃魂·百罗鬼帝"></item>
 </root>

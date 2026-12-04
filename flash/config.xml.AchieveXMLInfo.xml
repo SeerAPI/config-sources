@@ -945,6 +945,9 @@
 				<Rule ID="5" Threshold="5" AchievementPoint="0" achName="S2赛季群星牌专家" Desc="S2赛季群星牌首次达到专家段位" proicon="1517" icon="1"/>
 				<Rule ID="6" Threshold="6" AchievementPoint="0" achName="S2赛季群星牌传奇" Desc="S2赛季群星牌首次达到传奇段位" proicon="1518" icon="1"/>
 				<Rule ID="7" Threshold="7" AchievementPoint="0" achName="S2赛季群星牌群星之巅" Desc="S2赛季群星牌首次达到群星之巅段位" proicon="1519" icon="1"/>
+				<Rule ID="8" Threshold="8" AchievementPoint="0" achName="S3赛季群星牌专家" Desc="S3赛季群星牌首次到达专家段位" proicon="1535" icon="1"/>
+				<Rule ID="9" Threshold="9" AchievementPoint="0" achName="S3赛季群星牌传奇" Desc="S3赛季群星牌首次到达传奇段位" proicon="1536" icon="1"/>
+				<Rule ID="10" Threshold="10" AchievementPoint="0" achName="S3赛季群星牌群星之巅" Desc="S3赛季群星牌首次到达群星之巅段位" proicon="1537" icon="1"/>
 			</Branch>
 		</Branches>
 

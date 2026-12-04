@@ -615,6 +615,7 @@
 	<Fragment ID="2400615" show="1" Name="普卡因子" MonsterID="4966" Rarity="1" PetLimit="1" PetConsume="200" NewSeIdx="6469" effectId="2165" NewseConsume="100" MoveID="38643" MovesConsume="50" NeedmonID="0" NewMsglogId="" SeMsglog="" EffectMsglog=""/>
 	<Fragment ID="2400616" show="1" Name="瓦坎因子" MonsterID="4968" Rarity="2" PetLimit="1" PetConsume="400" NewSeIdx="6472" effectId="2167" NewseConsume="200" MoveID="38655" MovesConsume="100" NeedmonID="0" NewMsglogId="2611190700" SeMsglog="2611190701" EffectMsglog="2611190702"/>
 	<Fragment ID="2400617" show="1" Name="托罗阿因子" MonsterID="4970" Rarity="2" PetLimit="1" PetConsume="400" NewSeIdx="6473" effectId="2171" NewseConsume="200" MoveID="38661" MovesConsume="100" NeedmonID="0" NewMsglogId="2611260500" SeMsglog="2611260501" EffectMsglog="2611260502"/>
+	<Fragment ID="2400618" show="1" Name="师澜因子" MonsterID="4973" Rarity="2" PetLimit="1" PetConsume="400" NewSeIdx="6476" effectId="2174" NewseConsume="200" MoveID="38670" MovesConsume="100" NeedmonID="0" NewMsglogId="2612030800" SeMsglog="2612030801" EffectMsglog="2612030802"/>
 	
 	
 </Root>

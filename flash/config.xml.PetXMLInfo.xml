@@ -71915,6 +71915,7 @@
 		  <Move ID="32266" LearningLv="53"/>
 		  <Move ID="26239" LearningLv="57" Rec="1"/>
 		  <Move ID="32267" LearningLv="61" Rec="1"/>
+		  <SpMove ID="29535" Tag="2"/>
 </LearnableMoves>
 <ExtraMoves>
 		  <Move ID="32268" LearningLv="70"/>
@@ -80985,6 +80986,7 @@
 	      <Move ID="34025" LearningLv="73"/>
 	      <Move ID="27083" LearningLv="74" Rec="1"/>
 	      <Move ID="34026" LearningLv="75" Rec="1"/>
+	      <SpMove ID="29536" Tag="2"/>
 </LearnableMoves>
 <ExtraMoves>
 		 <Move ID="34027" LearningLv="72"/>
@@ -81866,6 +81868,7 @@
 		  <Move ID="34196" LearningLv="53"/>
 		  <Move ID="27164" LearningLv="57" Rec="1"/>
 		  <Move ID="34197" LearningLv="61" Rec="1"/>
+		  <SpMove ID="38671" Tag="3"/>
 </LearnableMoves>
 <ExtraMoves>
 		 <Move ID="34198" LearningLv="71"/>
@@ -87596,6 +87599,7 @@
 		  <Move ID="35392" LearningLv="53"/>
 		  <Move ID="27732" LearningLv="57" Rec="1" Tag="3"/>
 		  <Move ID="35393" LearningLv="61" Rec="1" Tag="4"/>
+		  <SpMove ID="38672" Tag="4"/>
 </LearnableMoves>
 <ExtraMoves>
 		 <Move ID="35394" LearningLv="76"/>
@@ -94583,6 +94587,7 @@
 			<Move ID="36927" LearningLv="53"/>
 			<Move ID="28487" LearningLv="57" Rec="1" Tag="3"/>
 			<Move ID="36928" LearningLv="61" Rec="1" Tag="4"/>
+			<SpMove ID="29534" Tag="1"/>
 		</LearnableMoves>
 		<ExtraMoves>
 			<Move ID="36929" LearningLv="76"/>
@@ -103953,6 +103958,29 @@
 		</LearnableMoves>
 		<ExtraMoves>
 			<Move ID="38667" LearningLv="76"/>
+		</ExtraMoves>
+	</Monster>
+	<Monster ID="4973" DefName="师澜" Type="20" GrowthType="4" HP="170" Atk="70" Def="112" SpAtk="136" SpDef="112" Spd="135" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="1" PetClass="3634" FormParam="0" CharacterAttrParam="4" GradeParam="4" AddSeParam="1" Resist="1">
+		<LearnableMoves>
+			<Move ID="10001" LearningLv="1"/>
+			<Move ID="20168" LearningLv="5"/>
+			<Move ID="10538" LearningLv="9"/>
+			<Move ID="20618" LearningLv="13"/>
+			<Move ID="14290" LearningLv="17"/>
+			<Move ID="38668" LearningLv="21" Rec="1" Tag="1"/>
+			<Move ID="20527" LearningLv="25"/>
+			<Move ID="11125" LearningLv="29"/>
+			<Move ID="23745" LearningLv="33"/>
+			<Move ID="10527" LearningLv="37"/>
+			<Move ID="23746" LearningLv="41"/>
+			<Move ID="16796" LearningLv="45"/>
+			<Move ID="29532" LearningLv="49" Rec="1" Tag="2"/>
+			<Move ID="23747" LearningLv="53"/>
+			<Move ID="29533" LearningLv="57" Rec="1" Tag="3"/>
+			<Move ID="38669" LearningLv="61" Rec="1" Tag="4"/>
+		</LearnableMoves>
+		<ExtraMoves>
+			<Move ID="38670" LearningLv="76"/>
 		</ExtraMoves>
 	</Monster>
 	
@@ -117439,6 +117467,8 @@
   <Monster ID="1400892" DefName="星际信使·米铃娜" RealId=""/>
   <Monster ID="1400893" DefName="夜宴余杯·潘多拉" RealId=""/>
   <Monster ID="1400894" DefName="茉蕊儿" RealId="3322"/>
+  <Monster ID="1400895" DefName="谐声先知·康迪亚克" RealId=""/>
+  <Monster ID="1400896" DefName="究梦旅人·天循" RealId=""/>
 
 </Monsters>
 

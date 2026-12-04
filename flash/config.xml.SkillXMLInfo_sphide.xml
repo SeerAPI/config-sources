@@ -157,6 +157,11 @@
 	<SpMoves id="143" monster="4200" newse="0" monstername="阿莱克托" moves="29477" movesname="至暗太牢" item="1728540" itemname="黯灭之信" itemnumber="1" itemtips="使用后可为阿莱克托开启全新技能：至暗太牢" movetype="2"/>
 	<SpMoves id="144" monster="3592" newse="6470" monstername="幽冥帝尊·修罗" moves="29524" movesname="焦魂冥墟" item="1728654" itemname="奈落之指" itemnumber="1" itemtips="使用后可为幽冥帝尊·修罗开启全新技能：焦魂冥墟" movetype="2"/>
 	<SpMoves id="145" monster="3396" newse="6471" monstername="灾厄女神潘多拉" moves="29525" movesname="夜暝渊墟" item="1728655" itemname="深渊之眼" itemnumber="1" itemtips="使用后可为灾厄女神潘多拉开启全新技能：夜暝渊墟" movetype="2"/>
+	<SpMoves id="146" monster="4568" newse="0" monstername="幽魅之影·杰格" moves="29534" movesname="混影伏行" item="1728670" itemname="肿胀之蛊" itemnumber="1" itemtips="使用后可为幽魅之影·杰格开启全新技能：混影伏行" movetype="2"/>
+	<SpMoves id="147" monster="3659" newse="0" monstername="巴斯蒂安" moves="29535" movesname="支离赝我" item="1728671" itemname="熔冬兵燹" itemnumber="1" itemtips="使用后可为巴斯蒂安开启全新技能：支离赝我" movetype="2"/>
+	<SpMoves id="148" monster="4048" newse="0" monstername="幻境界神" moves="38671" movesname="众像迭敛" item="1728672" itemname="幻境神颂" itemnumber="1" itemtips="使用后可为幻境界神开启全新技能：众像迭敛" movetype="2"/>
+	<SpMoves id="149" monster="4278" newse="0" monstername="阿特洛波斯" moves="38672" movesname="泯邪渡世锋" item="1728673" itemname="裁决之剑" itemnumber="1" itemtips="使用后可为阿特洛波斯开启全新技能：泯邪渡世锋" movetype="2"/>
+	<SpMoves id="150" monster="4012" newse="0" monstername="天幕神龙" moves="29536" movesname="四辰不陨" item="1728674" itemname="四象龙谕" itemnumber="1" itemtips="使用后可为天幕神龙开启全新技能：四辰不陨" movetype="2"/>
 
 
 
