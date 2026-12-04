@@ -903,7 +903,7 @@
     {
       "buff_id": "30060",
       "buff_param": "3_1",
-      "desc": "他走在潮流的最前沿，任何新出现的事务街头玩家都愿意去倾力尝试，毕竟机生苦短，肯定要找到自己最感兴趣的体验啦。",
+      "desc": "他走在潮流的最前沿，任何新出现的事物，街头玩家都愿意去倾力尝试，毕竟机生苦短，肯定要找到自己最感兴趣的体验啦。",
       "name": "街头玩家",
       "skill_name": "知名节奏",
       "skill_txt": "商店阶段中每3次主动刷新商店后，获得当回合可用的1次免费刷新（距离触发：{0}）",
@@ -939,6 +939,26 @@
       "skill_id": 47,
       "skill_round_limit": 0,
       "skill_type": 0
+    },
+    {
+      "buff_id": "30063",
+      "buff_param": "1",
+      "desc": "久经战场和同伴们考验的超能士官，沉着冷静，严于律己。他最擅长运用“精神之力”操控战局，是个不可轻视的对手。",
+      "name": "超能士官",
+      "skill_name": "超能感应",
+      "skill_txt": "随机获得1张具现法术，每回合限1次",
+      "skill_upgrade": "",
+      "count_num": 0,
+      "display": 1,
+      "health": 50,
+      "id": 48,
+      "nature": 10,
+      "pic_id": 48,
+      "skill_cost_num": 1,
+      "skill_game_limit": 0,
+      "skill_id": 48,
+      "skill_round_limit": 1,
+      "skill_type": 1
     },
     {
       "buff_id": "30020",

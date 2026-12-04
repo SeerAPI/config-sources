@@ -23475,7 +23475,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]战斗开始时，自身获得50只[color=#f35555]巫祖之眸[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]战斗开始时，自身获得50只[color=#f35555]巫祖之眸[/color]",
         "info": "战斗开始时，自身获得50只巫祖之眸",
         "param": [],
         "args_num": 0,
@@ -23484,7 +23484,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%令对手[color=#57c975]{1}[/color]，未触发则[color=#52a5f2]吸取[/color]对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}%令对手[color=#57c975]{1}[/color]，未触发则[color=#52a5f2]吸取[/color]对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次",
         "info": "{0}%令对手{1}，未触发则吸取对手最大体力的{2}%，自身每有{3}种能力值低于对手此效果重复{4}次",
         "param": [
           1,
@@ -23497,7 +23497,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]解除自身所处的异常状态并获得3回合[color=#f35555]嫉妒[/color]，每解除1种异常状态，额外获得1回合（boss有效）",
+        "analyze": "[sprite name=iconHit]解除自身所处的异常状态并获得3回合[color=#f35555]嫉妒[/color]，每解除1种异常状态，额外获得1回合",
         "info": "解除自身所处的异常状态并获得3回合嫉妒，每解除1种异常状态，额外获得1回合",
         "param": [],
         "args_num": 0,
@@ -23506,7 +23506,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合内，自身{1}技能额外附加[color=#52a5f2]上回合[/color]自身执行过的[color=#57c975]异常状态[/color]附加效果对应的异常状态（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合内，自身{1}技能额外附加[color=#52a5f2]上回合[/color]自身执行过的[color=#57c975]异常状态[/color]附加效果对应的异常状态",
         "info": "{0}回合内，自身{1}技能额外附加上回合自身执行过的异常状态附加效果对应的异常状态",
         "param": [
           15,
@@ -23519,7 +23519,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合内，自身每次受到[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]后，{1}%令对手[color=#57c975]{2}[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合内，自身每次受到[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]后，{1}%令对手[color=#57c975]{2}[/color]",
         "info": "{0}回合内，自身每次受到固定伤害、百分比伤害后，{1}%令对手{2}",
         "param": [
           1,
@@ -23532,7 +23532,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身位于场下时，为己方提供[color=#f35555]圣荷慰心[/color]支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果（boss有效）",
+        "analyze": "[sprite name=iconInherent]自身位于场下时，为己方提供[color=#f35555]圣荷慰心[/color]支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果",
         "info": "自身位于场下时，为己方提供圣荷慰心支援；战斗中，己方缥缈幽芙的击败效果也计入自身的被击败效果",
         "param": [],
         "args_num": 0,
@@ -23833,7 +23833,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系",
+        "analyze": "[sprite name=iconInherent]对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系",
         "info": "对手的属性技能处于无效状态时，此技能使用时将对手的系别变为暗影系",
         "param": [],
         "args_num": 0,
@@ -23874,6 +23874,42 @@
         "param": [],
         "args_num": 3,
         "id": 2630,
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]对手不处于能力下降状态时此[color=#52a5f2]技能先制[/color]+1",
+        "info": "对手不处于能力下降状态时此技能先制+1",
+        "param": [],
+        "args_num": 0,
+        "id": 2631,
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]未[color=#57c975]击败[/color]对手时，若对手[color=#52a5f2]当回合[/color]未使用技能则[color=#52a5f2]吸取[/color]对手所有技能{0}点PP，每溢出{1}点对手{2}回合内[color=#52a5f2]先制[/color]-{3}",
+        "info": "未击败对手时，若对手当回合未使用技能则吸取对手所有技能{0}点PP，每溢出{1}点对手{2}回合内先制-{3}",
+        "param": [],
+        "args_num": 4,
+        "id": 2632,
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]此技能位于1/2/3/4号位时，自身获得[color=#f35555]冠绝火龙神力[/color]/[color=#f35555]冠绝飞龙神力[/color]/[color=#f35555]冠绝岩龙神力[/color]/[color=#f35555]冠绝冰龙神力[/color]",
+        "info": "此技能位于1/2/3/4号位时，自身获得冠绝火龙/冠绝飞龙/冠绝岩龙/冠绝冰龙神力",
+        "param": [],
+        "args_num": 0,
+        "id": 2633,
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的[color=#52a5f2]攻击伤害[/color]后[color=#52a5f2]保留[/color]{2}点体力",
+        "info": "对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的攻击伤害后保留{2}点体力",
+        "param": [],
+        "args_num": 3,
+        "id": 2634,
         "key": "",
         "type": 0
       }

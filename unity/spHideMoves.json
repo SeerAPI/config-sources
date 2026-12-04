@@ -2697,6 +2697,61 @@
         "moves": 29525,
         "movetype": 2,
         "newse": 6471
+      },
+      {
+        "itemname": "肿胀之蛊",
+        "movesname": "混影伏行",
+        "id": 146,
+        "item": 1728670,
+        "itemnumber": 1,
+        "monster": 4568,
+        "moves": 29534,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "熔冬兵燹",
+        "movesname": "支离赝我",
+        "id": 147,
+        "item": 1728671,
+        "itemnumber": 1,
+        "monster": 3659,
+        "moves": 29535,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "幻境神颂",
+        "movesname": "众像迭敛",
+        "id": 148,
+        "item": 1728672,
+        "itemnumber": 1,
+        "monster": 4048,
+        "moves": 38671,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "裁决之剑",
+        "movesname": "泯邪渡世锋",
+        "id": 149,
+        "item": 1728673,
+        "itemnumber": 1,
+        "monster": 4278,
+        "moves": 38672,
+        "movetype": 2,
+        "newse": 0
+      },
+      {
+        "itemname": "四象龙谕",
+        "movesname": "四辰不陨",
+        "id": 150,
+        "item": 1728674,
+        "itemnumber": 1,
+        "monster": 4012,
+        "moves": 29536,
+        "movetype": 2,
+        "newse": 0
       }
     ]
   }

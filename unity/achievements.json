@@ -8962,6 +8962,48 @@
                     "id": 7,
                     "proicon": 1519,
                     "spe_name_bonus": 0
+                  },
+                  {
+                    "abtext": "",
+                    "ach_name": "S3赛季群星牌专家",
+                    "desc": "S3赛季群星牌首次到达专家段位",
+                    "threshold": "8",
+                    "title": "",
+                    "title_color": "",
+                    "ability_title": 0,
+                    "achievement_point": 0,
+                    "hide": 0,
+                    "id": 8,
+                    "proicon": 1535,
+                    "spe_name_bonus": 0
+                  },
+                  {
+                    "abtext": "",
+                    "ach_name": "S3赛季群星牌传奇",
+                    "desc": "S3赛季群星牌首次到达传奇段位",
+                    "threshold": "9",
+                    "title": "",
+                    "title_color": "",
+                    "ability_title": 0,
+                    "achievement_point": 0,
+                    "hide": 0,
+                    "id": 9,
+                    "proicon": 1536,
+                    "spe_name_bonus": 0
+                  },
+                  {
+                    "abtext": "",
+                    "ach_name": "S3赛季群星牌群星之巅",
+                    "desc": "S3赛季群星牌首次到达群星之巅段位",
+                    "threshold": "10",
+                    "title": "",
+                    "title_color": "",
+                    "ability_title": 0,
+                    "achievement_point": 0,
+                    "hide": 0,
+                    "id": 10,
+                    "proicon": 1537,
+                    "spe_name_bonus": 0
                   }
                 ],
                 "id": 175,

@@ -1414,8 +1414,8 @@
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4970,
-            "image_id": 4970,
+            "id": 4973,
+            "image_id": 4973,
             "label": 0,
             "mon_id": 0,
             "type": 0
@@ -1425,22 +1425,22 @@
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4971,
-            "image_id": 4971,
+            "id": 895,
+            "image_id": 1400895,
             "label": 0,
-            "mon_id": 0,
-            "type": 0
+            "mon_id": 4870,
+            "type": 1
           },
           {
             "desc": "",
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4972,
-            "image_id": 4972,
+            "id": 896,
+            "image_id": 1400896,
             "label": 0,
-            "mon_id": 0,
-            "type": 0
+            "mon_id": 3847,
+            "type": 1
           }
         ]
       }
@@ -25539,7 +25539,7 @@
       {
         "def_name": "幻境界神",
         "features": "幻境界皇的完全体，可以压缩空间产生超巨级能量，瞬间毁灭一切！",
-        "target": "",
+        "target": "150160",
         "id": 4048
       },
       {
@@ -31073,6 +31073,12 @@
         "features": "2026年包月精灵，万象录之《剪接灵魂之人》。他是过去阿派罗尼亚的著名导演，对摄影有着独到的艺术造诣，只可惜没能导演出属于自己的结局。",
         "target": "121000",
         "id": 4972
+      },
+      {
+        "def_name": "师澜",
+        "features": "师澜目前的职责是瓦伊图普的祭司，然而在前代塔普娜在世的时候，他是一名护卫，更早之前，他是海防队的队员。",
+        "target": "153201/1044",
+        "id": 4973
       },
       {
         "def_name": "镇世神岳·玄武",

@@ -15968,8 +15968,8 @@
         "type": 3
       },
       {
-        "go": "app/FinalActivityPanel",
-        "go_type": "module",
+        "go": "",
+        "go_type": "",
         "name": "曙光星律·圣光灵神",
         "skin_kind": [
           {
@@ -15981,7 +15981,7 @@
           }
         ],
         "id": 889,
-        "jump_target": 114183,
+        "jump_target": 0,
         "mon_id": 3311,
         "type": 18
       },
@@ -16004,8 +16004,8 @@
         "type": 3
       },
       {
-        "go": "app/FinalActivityPanel",
-        "go_type": "module",
+        "go": "",
+        "go_type": "",
         "name": "日蚀·终末大天使",
         "skin_kind": [
           {
@@ -16017,13 +16017,13 @@
           }
         ],
         "id": 891,
-        "jump_target": 114017,
+        "jump_target": 0,
         "mon_id": 4355,
         "type": 2
       },
       {
-        "go": "app/FinalActivityPanel",
-        "go_type": "module",
+        "go": "",
+        "go_type": "",
         "name": "星际信使·米铃娜",
         "skin_kind": [
           {
@@ -16035,13 +16035,13 @@
           }
         ],
         "id": 892,
-        "jump_target": 114188,
+        "jump_target": 0,
         "mon_id": 4969,
         "type": 3
       },
       {
-        "go": "app/FinalActivityPanel",
-        "go_type": "module",
+        "go": "",
+        "go_type": "",
         "name": "夜宴余杯·潘多拉",
         "skin_kind": [
           {
@@ -16053,13 +16053,13 @@
           }
         ],
         "id": 893,
-        "jump_target": 114190,
+        "jump_target": 0,
         "mon_id": 3396,
         "type": 16
       },
       {
-        "go": "app/FinalActivityPanel",
-        "go_type": "module",
+        "go": "",
+        "go_type": "",
         "name": "茉蕊儿",
         "skin_kind": [
           {
@@ -16071,9 +16071,45 @@
           }
         ],
         "id": 894,
-        "jump_target": 2,
+        "jump_target": 0,
         "mon_id": 3613,
         "type": 0
+      },
+      {
+        "go": "app/FinalActivityPanel",
+        "go_type": "module",
+        "name": "谐声先知·康迪亚克",
+        "skin_kind": [
+          {
+            "id": 1,
+            "life_time": 0,
+            "skin_type": 0,
+            "type": 2,
+            "year": 0
+          }
+        ],
+        "id": 895,
+        "jump_target": 2,
+        "mon_id": 4870,
+        "type": 3
+      },
+      {
+        "go": "app/FinalActivityPanel",
+        "go_type": "module",
+        "name": "究梦旅人·天循",
+        "skin_kind": [
+          {
+            "id": 1,
+            "life_time": 0,
+            "skin_type": 0,
+            "type": 2,
+            "year": 0
+          }
+        ],
+        "id": 896,
+        "jump_target": 114193,
+        "mon_id": 3847,
+        "type": 3
       }
     ]
   }

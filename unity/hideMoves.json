@@ -13539,7 +13539,7 @@
       },
       {
         "move_id": 38629,
-        "move_name1": "阿卡伊",
+        "move_name1": "拉卡伊",
         "move_name2": "守候",
         "pet_id": 4964
       },
@@ -13569,8 +13569,8 @@
       },
       {
         "move_id": 38655,
-        "move_name1": "阿卡",
-        "move_name2": "伊狂欢",
+        "move_name1": "拉卡伊",
+        "move_name2": "狂欢",
         "pet_id": 4968
       },
       {
@@ -13596,6 +13596,12 @@
         "move_name1": "游影",
         "move_name2": "摹心",
         "pet_id": 4972
+      },
+      {
+        "move_id": 38670,
+        "move_name1": "拉卡伊",
+        "move_name2": "见证",
+        "pet_id": 4973
       },
       {
         "move_id": 31143,

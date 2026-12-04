@@ -65,7 +65,7 @@
       "name": "petEffect",
       "redbadge": 116140,
       "signType": 0,
-      "sorting": 7,
+      "sorting": 8,
       "type": 2
     },
     {
@@ -201,7 +201,7 @@
       "name": "contractPat",
       "redbadge": 116130,
       "signType": 0,
-      "sorting": 6,
+      "sorting": 2,
       "type": 2
     },
     {
@@ -275,9 +275,9 @@
     {
       "Go": 182,
       "args": "",
-      "beginning": "2026_11_20 10:00:00",
+      "beginning": "2026_12_04 10:00:00",
       "channel": 0,
-      "ending": "2026_12_04 10:00:00",
+      "ending": "2026_12_18 10:00:00",
       "helptips": 0,
       "iOSreviewshow": 0,
       "id": 20,
@@ -303,7 +303,7 @@
       "name": "AwakeActivity",
       "redbadge": 0,
       "signType": 0,
-      "sorting": 4,
+      "sorting": 3,
       "type": 2
     },
     {
@@ -354,7 +354,7 @@
       "name": "lightUpHandBook",
       "redbadge": 116342,
       "signType": 0,
-      "sorting": 5,
+      "sorting": 4,
       "type": 3
     },
     {
@@ -660,7 +660,7 @@
       "name": "SpHideMovesShop",
       "redbadge": 116330,
       "signType": 0,
-      "sorting": 3,
+      "sorting": 1,
       "type": 2
     },
     {
@@ -813,7 +813,7 @@
       "name": "CastleSkin",
       "redbadge": 477,
       "signType": 1,
-      "sorting": 3,
+      "sorting": 5,
       "type": 1
     },
     {
@@ -1051,7 +1051,7 @@
       "name": "AnniversaryVaultEntry",
       "redbadge": 116320,
       "signType": 1,
-      "sorting": 4,
+      "sorting": 5,
       "type": 3
     },
     {
@@ -4423,9 +4423,9 @@
     {
       "Go": 755,
       "args": "",
-      "beginning": "2026_09_04 10:00:00",
+      "beginning": "2026_12_04 10:00:00",
       "channel": 0,
-      "ending": "2026_12_04 10:00:00",
+      "ending": "2027_02_26 10:00:00",
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 276,
@@ -4434,7 +4434,7 @@
       "name": "elfGacha",
       "redbadge": 342029,
       "signType": 0,
-      "sorting": 96,
+      "sorting": 5,
       "type": 1
     },
     {
@@ -5437,7 +5437,7 @@
       "name": "alphaBearFeatureUpgrade",
       "redbadge": 225,
       "signType": 0,
-      "sorting": 5,
+      "sorting": 7,
       "type": 2
     },
     {
@@ -7704,16 +7704,16 @@
     {
       "Go": 1052,
       "args": "",
-      "beginning": "2026_09_04 10:00:00",
+      "beginning": "2026_12_04 10:00:00",
       "channel": 0,
-      "ending": "2026_12_04 10:00:00",
+      "ending": "2027_02_06 10:00:00",
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 470,
       "isShow": 1,
-      "labelName": "仲夏夜之梦",
+      "labelName": "寒梅缀雪",
       "name": "canglanCard",
-      "redbadge": 400027,
+      "redbadge": 400069,
       "signType": 0,
       "sorting": 3,
       "type": 10
@@ -7721,9 +7721,9 @@
     {
       "Go": 1075,
       "args": "",
-      "beginning": "2026_09_04 10:00:00",
+      "beginning": "2026_12_04 10:00:00",
       "channel": 0,
-      "ending": "2026_10_09 10:00:00",
+      "ending": "2027_01_15 10:00:00",
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 471,
@@ -7766,7 +7766,7 @@
       "name": "goldenChurchUpPanel",
       "redbadge": 331,
       "signType": 0,
-      "sorting": 2,
+      "sorting": 6,
       "type": 2
     },
     {
@@ -7823,18 +7823,18 @@
     {
       "Go": 1076,
       "args": "",
-      "beginning": "2026_06_18 10:00:00",
+      "beginning": "2026_12_04 10:00:00",
       "channel": 0,
-      "ending": "2026_12_04 10:00:00",
+      "ending": "2027_02_26 10:00:00",
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 479,
       "isShow": 0,
-      "labelName": "凛冬之冠",
+      "labelName": "百变戏法",
       "name": "atuocardPublicity",
       "redbadge": 333,
       "signType": 0,
-      "sorting": 95,
+      "sorting": 7,
       "type": 1
     },
     {
@@ -8106,7 +8106,7 @@
       "name": "DaanheitianMainPanel",
       "redbadge": 349,
       "signType": 0,
-      "sorting": 2,
+      "sorting": 4,
       "type": 2
     },
     {
@@ -8616,7 +8616,7 @@
       "name": "kaijiayongshiEmoji",
       "redbadge": 370,
       "signType": 0,
-      "sorting": 70,
+      "sorting": 0,
       "type": 8
     },
     {
@@ -9071,9 +9071,9 @@
       "iOSreviewshow": 1,
       "id": 554,
       "isShow": 1,
-      "labelName": "冰雪庆典",
+      "labelName": "英雄庆典",
       "name": "assiyaHeroActivity",
-      "redbadge": 400100,
+      "redbadge": 400107,
       "signType": 0,
       "sorting": 1,
       "type": 10
@@ -10401,8 +10401,8 @@
       "name": "luckystarRotaActivity",
       "redbadge": 466,
       "signType": 0,
-      "sorting": 4,
-      "type": 8
+      "sorting": 12,
+      "type": 1
     },
     {
       "Go": 1328,
@@ -10588,7 +10588,7 @@
       "name": "petSaleHyy",
       "redbadge": 478,
       "signType": 0,
-      "sorting": 2,
+      "sorting": 4,
       "type": 1
     },
     {
@@ -10600,13 +10600,98 @@
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 645,
-      "isShow": 1,
+      "isShow": 0,
       "labelName": "暴乱·格劳瑞",
       "name": "getblglrcenter",
       "redbadge": 0,
       "signType": 0,
       "sorting": 11,
       "type": 1
+    },
+    {
+      "Go": 1339,
+      "args": "",
+      "beginning": "2026_12_04 10:00:00",
+      "channel": 0,
+      "ending": "2026_12_11 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 646,
+      "isShow": 1,
+      "labelName": "深海探球",
+      "name": "memoryHitCover",
+      "redbadge": 479,
+      "signType": 0,
+      "sorting": 2,
+      "type": 1
+    },
+    {
+      "Go": 445,
+      "args": "Assets/Game/UI/gethjjscenter/gethjjscenter.prefab",
+      "beginning": "",
+      "channel": 0,
+      "ending": "",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 647,
+      "isShow": 1,
+      "labelName": "幻境界神",
+      "name": "gethjjscenter",
+      "redbadge": 0,
+      "signType": 0,
+      "sorting": 11,
+      "type": 1
+    },
+    {
+      "Go": 445,
+      "args": "Assets/Game/UI/fairylandGame/fairylandGameEntry.prefab",
+      "beginning": "2026_12_04 10:00:00",
+      "channel": 0,
+      "ending": "2026_12_11 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 648,
+      "isShow": 1,
+      "labelName": "陷阱奇缘",
+      "name": "fairylandGame",
+      "redbadge": 480,
+      "signType": 0,
+      "sorting": 1,
+      "type": 1
+    },
+    {
+      "Go": 1343,
+      "args": "",
+      "beginning": "2026_12_04 10:00:00",
+      "channel": 0,
+      "ending": "2026_12_18 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 649,
+      "isShow": 1,
+      "labelName": "究梦旅人",
+      "name": "soulEmperorNewSkinPanel",
+      "redbadge": 482,
+      "signType": 0,
+      "sorting": 3,
+      "type": 1
+    },
+    {
+      "Go": 445,
+      "args": "Assets/Game/UI/ugcbanner1204/ugcbanner1204.prefab",
+      "beginning": "2026_12_04 10:00:00",
+      "channel": 0,
+      "ending": "2027_02_25 00:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 650,
+      "isShow": 1,
+      "labelName": "打群星牌赚钱",
+      "name": "ugcbanner1204",
+      "redbadge": 481,
+      "signType": 0,
+      "sorting": 1,
+      "type": 9
     }
   ]
 }

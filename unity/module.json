@@ -7098,6 +7098,34 @@
       "is_full_screen": 1,
       "module_name": "swordcoralActivity",
       "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1342,
+      "is_full_screen": 1,
+      "module_name": "fairylandGame",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1343,
+      "is_full_screen": 1,
+      "module_name": "soulEmperorNewSkinPanel",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1344,
+      "is_full_screen": 1,
+      "module_name": "gethhjsmain",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1345,
+      "is_full_screen": 1,
+      "module_name": "elfTrialGame",
+      "res_config": []
     }
   ]
 }

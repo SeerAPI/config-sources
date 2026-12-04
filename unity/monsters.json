@@ -454707,7 +454707,15 @@
               "tag": 0
             }
           ],
-          "sp_move": []
+          "sp_move": [
+            {
+              "id": 29535,
+              "learning_lv": 0,
+              "rec": 0,
+              "tag": 2,
+              "tag2": 0
+            }
+          ]
         },
         "move": null,
         "show_extra_moves": null,
@@ -508418,7 +508426,15 @@
               "tag": 0
             }
           ],
-          "sp_move": []
+          "sp_move": [
+            {
+              "id": 29536,
+              "learning_lv": 0,
+              "rec": 0,
+              "tag": 2,
+              "tag2": 0
+            }
+          ]
         },
         "move": null,
         "show_extra_moves": null,
@@ -513662,7 +513678,15 @@
               "tag": 0
             }
           ],
-          "sp_move": []
+          "sp_move": [
+            {
+              "id": 38671,
+              "learning_lv": 0,
+              "rec": 0,
+              "tag": 3,
+              "tag2": 0
+            }
+          ]
         },
         "move": null,
         "show_extra_moves": null,
@@ -547675,7 +547699,15 @@
               "tag": 4
             }
           ],
-          "sp_move": []
+          "sp_move": [
+            {
+              "id": 38672,
+              "learning_lv": 0,
+              "rec": 0,
+              "tag": 4,
+              "tag2": 0
+            }
+          ]
         },
         "move": null,
         "show_extra_moves": null,
@@ -589095,7 +589127,15 @@
               "tag": 4
             }
           ],
-          "sp_move": []
+          "sp_move": [
+            {
+              "id": 29534,
+              "learning_lv": 0,
+              "rec": 0,
+              "tag": 1,
+              "tag2": 0
+            }
+          ]
         },
         "move": null,
         "show_extra_moves": null,
@@ -644740,6 +644780,148 @@
         "support": 0,
         "transform": 0,
         "type": 50,
+        "vip": 0
+      },
+      {
+        "def_name": "师澜",
+        "extra_moves": {
+          "adv_move": [],
+          "move": [
+            {
+              "id": 38670,
+              "learning_lv": 76,
+              "rec": 0,
+              "tag": 0
+            }
+          ],
+          "sp_move": []
+        },
+        "learnable_moves": {
+          "adv_move": [],
+          "move": [
+            {
+              "id": 10001,
+              "learning_lv": 1,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 20168,
+              "learning_lv": 5,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 10538,
+              "learning_lv": 9,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 20618,
+              "learning_lv": 13,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 14290,
+              "learning_lv": 17,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 38668,
+              "learning_lv": 21,
+              "rec": 1,
+              "tag": 1
+            },
+            {
+              "id": 20527,
+              "learning_lv": 25,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 11125,
+              "learning_lv": 29,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 23745,
+              "learning_lv": 33,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 10527,
+              "learning_lv": 37,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 23746,
+              "learning_lv": 41,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 16796,
+              "learning_lv": 45,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 29532,
+              "learning_lv": 49,
+              "rec": 1,
+              "tag": 2
+            },
+            {
+              "id": 23747,
+              "learning_lv": 53,
+              "rec": 0,
+              "tag": 0
+            },
+            {
+              "id": 29533,
+              "learning_lv": 57,
+              "rec": 1,
+              "tag": 3
+            },
+            {
+              "id": 38669,
+              "learning_lv": 61,
+              "rec": 1,
+              "tag": 4
+            }
+          ],
+          "sp_move": []
+        },
+        "move": null,
+        "show_extra_moves": null,
+        "sp_extra_moves": null,
+        "atk": 70,
+        "character_attr_param": 4,
+        "combo": 0,
+        "def": 112,
+        "evolv_flag": 0,
+        "evolves_to": 0,
+        "evolving_lv": 0,
+        "free_forbidden": 1,
+        "gender": 1,
+        "hp": 170,
+        "id": 4973,
+        "is_fly_pet": 0,
+        "is_ride_pet": 0,
+        "pet_class": 3634,
+        "real_id": 0,
+        "sp_atk": 136,
+        "sp_def": 112,
+        "spd": 135,
+        "support": 0,
+        "transform": 0,
+        "type": 20,
         "vip": 0
       },
       {
@@ -748568,6 +748750,66 @@
         "is_ride_pet": 0,
         "pet_class": 0,
         "real_id": 3322,
+        "sp_atk": 0,
+        "sp_def": 0,
+        "spd": 0,
+        "support": 0,
+        "transform": 0,
+        "type": 0,
+        "vip": 0
+      },
+      {
+        "def_name": "谐声先知·康迪亚克",
+        "extra_moves": null,
+        "learnable_moves": null,
+        "move": null,
+        "show_extra_moves": null,
+        "sp_extra_moves": null,
+        "atk": 0,
+        "character_attr_param": 0,
+        "combo": 0,
+        "def": 0,
+        "evolv_flag": 0,
+        "evolves_to": 0,
+        "evolving_lv": 0,
+        "free_forbidden": 0,
+        "gender": 0,
+        "hp": 0,
+        "id": 1400895,
+        "is_fly_pet": 0,
+        "is_ride_pet": 0,
+        "pet_class": 0,
+        "real_id": 0,
+        "sp_atk": 0,
+        "sp_def": 0,
+        "spd": 0,
+        "support": 0,
+        "transform": 0,
+        "type": 0,
+        "vip": 0
+      },
+      {
+        "def_name": "究梦旅人·天循",
+        "extra_moves": null,
+        "learnable_moves": null,
+        "move": null,
+        "show_extra_moves": null,
+        "sp_extra_moves": null,
+        "atk": 0,
+        "character_attr_param": 0,
+        "combo": 0,
+        "def": 0,
+        "evolv_flag": 0,
+        "evolves_to": 0,
+        "evolving_lv": 0,
+        "free_forbidden": 0,
+        "gender": 0,
+        "hp": 0,
+        "id": 1400896,
+        "is_fly_pet": 0,
+        "is_ride_pet": 0,
+        "pet_class": 0,
+        "real_id": 0,
         "sp_atk": 0,
         "sp_def": 0,
         "spd": 0,
