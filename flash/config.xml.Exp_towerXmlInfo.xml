@@ -1,0 +1,8 @@
+<root>
+	<item id="1" rewardtype="1_1" rewardid="3_1" rewardnum="300000_3000" raidunlocktext="20回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="20" bosslist="15566_15567_15568" sebossid="18424" />
+	<item id="2" rewardtype="1_1" rewardid="3_1" rewardnum="600000_6000" raidunlocktext="20回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="20" bosslist="15566_15567_15568" sebossid="18425" />
+	<item id="3" rewardtype="1_1" rewardid="3_1" rewardnum="900000_9000" raidunlocktext="12回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="12" bosslist="15567_15568_15569_15570" sebossid="18426" />
+	<item id="4" rewardtype="1_1" rewardid="3_1" rewardnum="1200000_12000" raidunlocktext="12回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="12" bosslist="15568_15569_15570_15571" sebossid="18427" />
+	<item id="5" rewardtype="1_1" rewardid="3_1" rewardnum="1500000_15000" raidunlocktext="10回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="10" bosslist="15569_15572_15570_15571_15573" sebossid="18428" />
+	<item id="6" rewardtype="1_1" rewardid="3_1" rewardnum="1800000_18000" raidunlocktext="10回合内击败本层所有BOSS，即可开启扫荡功能" raidunlockarg="10" bosslist="15574_15575_15576_15577_15578_15588" sebossid="18429" />
+</root>
