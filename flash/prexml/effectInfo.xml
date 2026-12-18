@@ -2492,6 +2492,7 @@
 	<Effect id="2653" argsNum="0" info="消除对手回合类效果，消除成功自身恢复全部PP值" analyze="[sprite name=iconHit]消除对手[color=#52a5f2]回合类效果[/color]，消除成功自身恢复全部PP值"/>
 	<Effect id="2654" argsNum="2" info="若打出致命一击则每有{0}个致命一击来源自身免疫下{1}次受到的异常状态" analyze="[sprite name=iconHit]若打出[color=#52a5f2]致命一击[/color]则每有{0}个[color=#52a5f2]致命一击来源[/color]自身免疫下{1}次受到的异常状态"/>
 	<Effect id="2655" argsNum="3" info="若自身上次攻击技能的致命一击来源中包含狂怒之雷则对手{0}回合内属性技能无效，致命一击来源数达到{1}时回合数+{2}" analyze="[sprite name=iconHit]若自身上次攻击技能的[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]则对手{0}回合内属性[color=#52a5f2]技能无效[/color]，[color=#52a5f2]致命一击来源[/color]数[color=#52a5f2]达到[/color]{1}时回合数+{2}"/>
+	<Effect id="2656" argsNum="1" info="{0}回合内自身抵挡受到的致命一击" analyze="[sprite name=iconHit]{0}回合内自身抵挡受到的[color=#52a5f2]致命一击[/color]"/>
 	
  </root>
  <!--
