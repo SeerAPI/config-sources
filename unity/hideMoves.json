@@ -13616,6 +13616,30 @@
         "pet_id": 3994
       },
       {
+        "move_id": 38682,
+        "move_name1": "械灵",
+        "move_name2": "腐髑",
+        "pet_id": 4975
+      },
+      {
+        "move_id": 38684,
+        "move_name1": "神代",
+        "move_name2": "魔焰裂空",
+        "pet_id": 4976
+      },
+      {
+        "move_id": 38686,
+        "move_name1": "神代",
+        "move_name2": "浪打千击",
+        "pet_id": 4977
+      },
+      {
+        "move_id": 38688,
+        "move_name1": "神代",
+        "move_name2": "金光绿叶",
+        "pet_id": 4978
+      },
+      {
         "move_id": 31143,
         "move_name1": "神灵",
         "move_name2": "救世光",
