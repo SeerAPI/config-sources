@@ -5533,12 +5533,16 @@
 	<item id="1728674" level="0" color="#ffffff" des="前往精灵背包技能栏使用该道具，使用后可开启【天幕神龙】全新技能：四辰不陨" />
 	<item id="1728682" level="0" color="#ffffff" des="购买可获得75英雄币" />
 	<item id="1728683" level="0" color="#ffffff" des="购买可获得500英雄币" />
+	<item id="1728702" level="0" color="#ffffff" des="幻境试炼中产出的神代·魔焰猩猩碎片，收集500个可兑换神代·魔焰猩猩" />
+	<item id="1728703" level="0" color="#ffffff" des="幻境试炼中产出的神代·鲁斯王碎片，收集500个可兑换神代·鲁斯王" />
+	<item id="1728704" level="0" color="#ffffff" des="幻境试炼中产出的神代·丽莎布布碎片，收集500个可兑换神代·丽莎布布" />
 	<item id="1728710" level="0" color="#ffffff" des="购买后立即恢复7点生命值" />
 	<item id="1728711" level="0" color="#ffffff" des="购买后立即恢复12点生命值" />
-	<item id="1728712" level="0" color="#ffffff" des="使用后，下场战斗中可以预测敌人部分出招" />
+	<item id="1728712" level="0" color="#ffffff" des="使用后，下场战斗中可以预测敌人前3回合出招" />
 	<item id="1728713" level="0" color="#ffffff" des="使用后，下场战斗中可以预测敌人全部出招" />
 	<item id="1728714" level="0" color="#ffffff" des="可以开启幻光盘中锁住的格子" />
 	<item id="1728716" level="0" color="#ffffff" des="在精灵觉醒中挑战获得，可用于暴乱·格劳瑞精灵觉醒" />
+	<item id="1728728" level="0" color="#ffffff" des="可以在幻境试炼中购买商品的货币" />
 	
 	
 	<!-- 二代刻印宝石 -->
@@ -6556,6 +6560,7 @@
 	<item id="2400617" level="0" color="#ffffff" des="可在【精灵因子背包】合成获得托罗阿或对其进行能力提升，共需消耗700因子" />
 	<item id="2400618" level="0" color="#ffffff" des="可在【精灵因子背包】合成获得师澜或对其进行能力提升，共需消耗700因子" />
 	<item id="2400619" level="0" color="#ffffff" des="可在【精灵因子背包】合成获得髓影·多尔西斯或对其进行能力提升，共需消耗918因子" />
+	<item id="2400620" level="0" color="#ffffff" des="可在【精灵因子背包】合成获得腐髑·卡德维尔或对其进行能力提升，共需消耗700因子" />
 	
 	<!-- 限时道具 -->
 	<item id="2500001" level="0" color="#ffffff" des="【限时·关卡扫荡券】：可在【精灵因子】类型的S级关卡中使用，此物品会在获得物品后的7天内过期而消失，在使用时会优先扣除离过期时间最近的那一个道具"/>

@@ -2617,11 +2617,11 @@ Year：该皮肤所属的年份（当前仅面向巅峰时装）
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>
 
-	<Skin ID="783" MonID="3954" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="8" Name="冬日礼颂·枫眠" >
+	<Skin ID="783" MonID="3954" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="8" Name="冬日礼颂·枫眠" Jumptarget="114026">
 		<SkinKind ID="1" Type="2" LifeTime="0" SkinType="11"/>
 	</Skin>
 
-	<Skin ID="784" MonID="3739" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="8" Name="雪境牧礼使·玛洛迪斯" >
+	<Skin ID="784" MonID="3739" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="8" Name="雪境牧礼使·玛洛迪斯" Jumptarget="114026">
 		<SkinKind ID="1" Type="2" LifeTime="0" SkinType="11"/>
 	</Skin>
 
@@ -3077,6 +3077,10 @@ Year：该皮肤所属的年份（当前仅面向巅峰时装）
 	</Skin>	
 
     <Skin ID="898" MonID="4853" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs="" Type="3" Name="纯白朝阳·梅赫维特" Go="app/FinalActivityPanel" GoType="module" Jumptarget="114194">
+		<SkinKind ID="1" Type="2" LifeTime="0"/>
+	</Skin>	
+
+    <Skin ID="899" MonID="3311" Target="0" Occasion="1" AddWay="1" Attribute="" SkinEffectID="" SkinEffectArgs=""  Name="圣光灵皇" Go="app/FinalActivityPanel" GoType="module" Jumptarget="2">
 		<SkinKind ID="1" Type="2" LifeTime="0"/>
 	</Skin>	
 

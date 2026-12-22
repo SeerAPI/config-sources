@@ -104015,10 +104015,89 @@
 	</Monster>
 	
 	
+	<Monster ID="4975" DefName="腐髑·卡德维尔" Type="103" GrowthType="4" HP="162" Atk="154" Def="108" SpAtk="70" SpDef="108" Spd="133" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="0" PetClass="3636" FormParam="0" CharacterAttrParam="0" GradeParam="4" AddSeParam="1" Resist="1">
+		<LearnableMoves>
+			<Move ID="10086" LearningLv="1"/>
+			<Move ID="20889" LearningLv="5"/>
+			<Move ID="13601" LearningLv="9"/>
+			<Move ID="20241" LearningLv="13"/>
+			<Move ID="10330" LearningLv="17"/>
+			<Move ID="38680" LearningLv="21" Rec="1" Tag="1"/>
+			<Move ID="20355" LearningLv="25"/>
+			<Move ID="13693" LearningLv="29"/>
+			<Move ID="24622" LearningLv="33"/>
+			<Move ID="10183" LearningLv="37"/>
+			<Move ID="24623" LearningLv="41"/>
+			<Move ID="33501" LearningLv="45"/>
+			<Move ID="29540" LearningLv="49" Rec="1" Tag="2"/>
+			<Move ID="33502" LearningLv="53"/>
+			<Move ID="29541" LearningLv="57" Rec="1" Tag="3"/>
+			<Move ID="38681" LearningLv="61" Rec="1" Tag="4"/>
+		</LearnableMoves>
+		<ExtraMoves>
+			<Move ID="38682" LearningLv="76"/>
+		</ExtraMoves>
+	</Monster>
 	
+	<Monster ID="4976" DefName="神代·魔焰猩猩" Type="77" GrowthType="4" HP="164" Atk="146" Def="115" SpAtk="70" SpDef="115" Spd="140" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="1" PetClass="3637" FormParam="0" CharacterAttrParam="0" GradeParam="5" AddSeParam="1" Resist="1">
+		<LearnableMoves>
+			<Move ID="10086" LearningLv="1"/>
+			<Move ID="20001" LearningLv="5"/>
+			<Move ID="10817" LearningLv="9"/>
+			<Move ID="38573" LearningLv="13"/>
+			<Move ID="29470" LearningLv="17"/>
+			<Move ID="38574" LearningLv="21" Rec="1" Tag="1"/>
+			<Move ID="10412" LearningLv="25"/>
+			<Move ID="29471" LearningLv="29"/>
+			<Move ID="10030" LearningLv="33"/>
+			<Move ID="29542" LearningLv="37" Rec="1" Tag="2"/>
+			<Move ID="29543" LearningLv="41" Rec="1" Tag="3"/>
+			<Move ID="38683" LearningLv="45" Rec="1" Tag="4"/>
+		</LearnableMoves>
+		<ExtraMoves>
+			<Move ID="38684" LearningLv="76"/>
+		</ExtraMoves>
+	</Monster>
 	
+	<Monster ID="4977" DefName="神代·鲁斯王" Type="133" GrowthType="4" HP="174" Atk="151" Def="110" SpAtk="70" SpDef="110" Spd="135" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="1" PetClass="3638" FormParam="0" CharacterAttrParam="0" GradeParam="5" AddSeParam="1" Resist="1">
+		<LearnableMoves>
+			<Move ID="11008" LearningLv="1"/>
+			<Move ID="20003" LearningLv="5"/>
+			<Move ID="38576" LearningLv="9"/>
+			<Move ID="10024" LearningLv="13"/>
+			<Move ID="29472" LearningLv="17"/>
+			<Move ID="38577" LearningLv="21" Rec="1" Tag="1"/>
+			<Move ID="11010" LearningLv="25"/>
+			<Move ID="29473" LearningLv="29"/>
+			<Move ID="11011" LearningLv="33"/>
+			<Move ID="29544" LearningLv="37" Rec="1" Tag="2"/>
+			<Move ID="29545" LearningLv="41" Rec="1" Tag="3"/>
+			<Move ID="38685" LearningLv="45" Rec="1" Tag="4"/>
+		</LearnableMoves>
+		<ExtraMoves>
+			<Move ID="38686" LearningLv="76"/>
+		</ExtraMoves>
+	</Monster>
 	
-	
+	<Monster ID="4978" DefName="神代·丽莎布布" Type="82" GrowthType="4" HP="180" Atk="70" Def="120" SpAtk="130" SpDef="120" Spd="130" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="2" PetClass="3639" FormParam="0" CharacterAttrParam="4" GradeParam="5" AddSeParam="1" Resist="1">
+		<LearnableMoves>
+			<Move ID="10001" LearningLv="1"/>
+			<Move ID="20001" LearningLv="5"/>
+			<Move ID="10002" LearningLv="9"/>
+			<Move ID="38579" LearningLv="13"/>
+			<Move ID="20008" LearningLv="17"/>
+			<Move ID="38580" LearningLv="21" Rec="1" Tag="1"/>
+			<Move ID="10012" LearningLv="25"/>
+			<Move ID="29474" LearningLv="29"/>
+			<Move ID="29475" LearningLv="33"/>
+			<Move ID="29546" LearningLv="37" Rec="1" Tag="2"/>
+			<Move ID="29547" LearningLv="41" Rec="1" Tag="3"/>
+			<Move ID="38687" LearningLv="45" Rec="1" Tag="4"/>
+		</LearnableMoves>
+		<ExtraMoves>
+			<Move ID="38688" LearningLv="76"/>
+		</ExtraMoves>
+	</Monster>
 	
 	<Monster ID="4995" DefName="镇世神岳·玄武" Type="37" GrowthType="4" HP="125" Atk="100" Def="120" SpAtk="95" SpDef="120" Spd="90" YieldingExp="140" CatchRate="0" YieldingEV="0 0 0 0 0 0" FreeForbidden="1" FuseMaster="0" FuseSub="0" Gender="1" PetClass="3656" FormParam="0" CharacterAttrParam="0" GradeParam="5" AddSeParam="1" Resist="1">
 		<LearnableMoves>
@@ -104039,10 +104118,10 @@
 			<Move ID="11148" LearningLv="57"/>
 			<Move ID="20569" LearningLv="61"/>
 			<Move ID="11146" LearningLv="71"/>
-			<Move ID="38548" LearningLv="72"/>
-			<Move ID="29463" LearningLv="73"/>
-			<Move ID="29464" LearningLv="74"/>
-			<Move ID="38549" LearningLv="75"/>
+			<Move ID="38548" LearningLv="72" Rec="1" Tag="1"/>
+			<Move ID="29463" LearningLv="73" Rec="1" Tag="2"/>
+			<Move ID="29464" LearningLv="74" Rec="1" Tag="3"/>
+			<Move ID="38549" LearningLv="75" Rec="1" Tag="4"/>
 		</LearnableMoves>
 		<ExtraMoves>
 			<Move ID="38550" LearningLv="76"/>
@@ -104103,10 +104182,10 @@
 		  <Move ID="16688" LearningLv="61"/>
 	      <Move ID="23800" LearningLv="63"/>
 	      <Move ID="23771" LearningLv="65"/>
-	      <Move ID="38624" LearningLv="66"/>
-	      <Move ID="29502" LearningLv="67"/>
-	      <Move ID="29503" LearningLv="68"/>
-	      <Move ID="38625" LearningLv="69"/>
+	      <Move ID="38624" LearningLv="66" Rec="1" Tag="1"/>
+	      <Move ID="29502" LearningLv="67" Rec="1" Tag="2"/>
+	      <Move ID="29503" LearningLv="68" Rec="1" Tag="3"/>
+	      <Move ID="38625" LearningLv="69" Rec="1" Tag="4"/>
 
 </LearnableMoves>
 <ExtraMoves>
@@ -117501,6 +117580,7 @@
   <Monster ID="1400896" DefName="究梦旅人·天循" RealId=""/>
   <Monster ID="1400897" DefName="玄曜·格劳瑞" RealId=""/>
   <Monster ID="1400898" DefName="纯白朝阳·梅赫维特" RealId=""/>
+  <Monster ID="1400899" DefName="圣光灵皇" RealId="2873"/>
 
 </Monsters>
 

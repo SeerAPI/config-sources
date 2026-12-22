@@ -24314,11 +24314,20 @@
 	<item icon="" itemID="1728699" price="40" vip="1" type="0" productType="-1" malldiscount="0" productID="262930" name="付费扫荡地狱关卡（髓影·多尔西斯）"></item>
 	<item icon="" itemID="1728700" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262931" name="购买获得髓影·多尔西斯因子"></item>
 	<item icon="" itemID="1728701" price="10" vip="1" type="0" productType="-1" malldiscount="0" productID="262932" name="购买游戏次数"></item>
-	<item icon="" itemID="1728705" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262933" name="1218道具4"></item>
-	<item icon="" itemID="1728706" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262934" name="1218道具5"></item>
-	<item icon="" itemID="1728707" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262935" name="1218道具6"></item>
-	<item icon="" itemID="1728708" price="15" vip="1" type="0" productType="-1" malldiscount="0" productID="262936" name="1218道具7"></item>
-	<item icon="" itemID="1728709" price="8" vip="1" type="0" productType="-1" malldiscount="0" productID="262937" name="1218道具8"></item>
+	<item icon="" itemID="1728705" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262933" name="购买魔焰猩猩碎片"></item>
+	<item icon="" itemID="1728706" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262934" name="购买鲁斯王碎片"></item>
+	<item icon="" itemID="1728707" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262935" name="购买丽莎布布碎片"></item>
+	<item icon="" itemID="1728708" price="15" vip="1" type="0" productType="-1" malldiscount="0" productID="262936" name="重置幻境试炼进度"></item>
+	<item icon="" itemID="1728709" price="8" vip="1" type="0" productType="-1" malldiscount="0" productID="262937" name="快速通过铸型之光关卡"></item>
 	<item icon="" itemID="1728717" price="1" vip="1" type="0" productType="-1" malldiscount="0" productID="262938" name="购买狂雷结晶"></item>
 	<item icon="" itemID="1728718" price="598" vip="1" type="0" productType="-1" malldiscount="0" productID="262939" name="一键觉醒暴乱·格劳瑞"></item>
+	<item icon="" itemID="1728719" price="598" vip="1" type="0" productType="-1" malldiscount="0" productID="262940" name="至尊获得精灵【腐髑·卡德维尔】"></item>
+	<item icon="" itemID="1728720" price="30" vip="1" type="0" productType="-1" malldiscount="0" productID="262941" name="购买每日挑战次数（腐髑·卡德维尔）"></item>
+	<item icon="" itemID="1728721" price="20" vip="1" type="0" productType="-1" malldiscount="0" productID="262942" name="付费扫荡简单关卡（腐髑·卡德维尔）"></item>
+	<item icon="" itemID="1728722" price="30" vip="1" type="0" productType="-1" malldiscount="0" productID="262943" name="付费扫荡困难关卡（腐髑·卡德维尔）"></item>
+	<item icon="" itemID="1728723" price="40" vip="1" type="0" productType="-1" malldiscount="0" productID="262944" name="付费扫荡地狱关卡（腐髑·卡德维尔）"></item>
+	<item icon="" itemID="1728724" price="2" vip="1" type="0" productType="-1" malldiscount="0" productID="262945" name="购买获得腐髑·卡德维尔因子"></item>
+	<item icon="" itemID="1728725" price="10" vip="1" type="0" productType="-1" malldiscount="0" productID="262946" name="购买游戏次数"></item>
+	<item icon="" itemID="1728726" price="1" vip="1" type="0" productType="-1" malldiscount="0" productID="262947" name="年费先遣礼包单价"></item>
+	<item icon="" itemID="1728727" price="10" vip="1" type="0" productType="-1" malldiscount="0" productID="262948" name="购买【最终防线】游戏次数"></item>
 </root>

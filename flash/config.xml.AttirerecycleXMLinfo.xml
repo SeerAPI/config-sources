@@ -1762,6 +1762,67 @@
 	<Attirerecycle ID="99" ItemID="1718356" ItemName="伊特丽丝120钻代金券" OutputNum="20"/>
 	<Attirerecycle ID="100" ItemID="1718357" ItemName="伊特丽丝150钻代金券" OutputNum="20"/>
 
+<!-- 20261218第二十八期-->
+    <Attirerecycle ID="101" ItemID="1718385" ItemName="地核之能" OutputNum="20"/>
+	<Attirerecycle ID="102" ItemID="1718427" ItemName="炮铳能量" OutputNum="20"/>
+	<Attirerecycle ID="103" ItemID="1718437" ItemName="圣灵精魂" OutputNum="20"/>
+	<Attirerecycle ID="104" ItemID="1718439" ItemName="恶毒南瓜藤" OutputNum="20"/>
+	<Attirerecycle ID="105" ItemID="1718444" ItemName="惊悚软糖" OutputNum="20"/>
+	<Attirerecycle ID="106" ItemID="1718480" ItemName="万圣节糖果" OutputNum="20"/>
+	<Attirerecycle ID="107" ItemID="1718483" ItemName="逆世冰狐50钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="108" ItemID="1718484" ItemName="逆世冰狐80钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="109" ItemID="1718485" ItemName="逆世冰狐120钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="110" ItemID="1718486" ItemName="逆世冰狐150钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="111" ItemID="1718528" ItemName="淘乐节桃桃兑换券" OutputNum="20"/>
+	<Attirerecycle ID="112" ItemID="1718534" ItemName="光影之花" OutputNum="20"/>
+	<Attirerecycle ID="113" ItemID="1718535" ItemName="灿金狂欢奖券" OutputNum="20"/>
+	<Attirerecycle ID="114" ItemID="1718536" ItemName="白银狂欢奖券" OutputNum="20"/>
+	<Attirerecycle ID="115" ItemID="1718537" ItemName="石砖狂欢奖券" OutputNum="20"/>
+	<Attirerecycle ID="116" ItemID="1718540" ItemName="红色染色原块" OutputNum="20"/>
+	<Attirerecycle ID="117" ItemID="1718541" ItemName="黄色染色原块" OutputNum="20"/>
+	<Attirerecycle ID="118" ItemID="1718542" ItemName="蓝色染色原块" OutputNum="20"/>
+	<Attirerecycle ID="119" ItemID="1718547" ItemName="九周年平民神宠币" OutputNum="20"/>
+	<Attirerecycle ID="120" ItemID="1718548" ItemName="精灵许愿体验币" OutputNum="20"/>
+	<Attirerecycle ID="121" ItemID="1718569" ItemName="颜洛夕50钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="122" ItemID="1718570" ItemName="颜洛夕80钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="123" ItemID="1718571" ItemName="颜洛夕120钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="124" ItemID="1718572" ItemName="颜洛夕150钻代金券" OutputNum="20"/>
+	<Attirerecycle ID="125" ItemID="1703191" ItemName="龙族金币" OutputNum="20"/>
+	<Attirerecycle ID="126" ItemID="1706016" ItemName="圣光之息" OutputNum="20"/>
+	<Attirerecycle ID="127" ItemID="1706107" ItemName="火元素结晶" OutputNum="20"/>
+	<Attirerecycle ID="128" ItemID="1706111" ItemName="马尔修斯变身能量块" OutputNum="20"/>
+	<Attirerecycle ID="129" ItemID="1706164" ItemName="白色数据卡" OutputNum="20"/>
+	<Attirerecycle ID="130" ItemID="1706165" ItemName="粉色数据卡" OutputNum="20"/>
+	<Attirerecycle ID="131" ItemID="1706166" ItemName="黄色数据卡" OutputNum="20"/>
+	<Attirerecycle ID="132" ItemID="1706232" ItemName="暗金粉尘" OutputNum="20"/>
+	<Attirerecycle ID="133" ItemID="1706234" ItemName="乐园入场券" OutputNum="20"/>
+	<Attirerecycle ID="134" ItemID="1706333" ItemName="虚铜之匙" OutputNum="20"/>
+	<Attirerecycle ID="135" ItemID="1706335" ItemName="精金之匙" OutputNum="20"/>
+	<Attirerecycle ID="136" ItemID="1706337" ItemName="破损秘卷" OutputNum="20"/>
+	<Attirerecycle ID="137" ItemID="1706338" ItemName="古朴秘卷" OutputNum="20"/>
+	<Attirerecycle ID="138" ItemID="1706339" ItemName="微光秘卷" OutputNum="20"/>
+	<Attirerecycle ID="139" ItemID="1706340" ItemName="辉耀秘卷" OutputNum="20"/>
+	<Attirerecycle ID="140" ItemID="1706389" ItemName="皇者气息" OutputNum="20"/>
+	<Attirerecycle ID="141" ItemID="1706436" ItemName="上古神符壹" OutputNum="20"/>
+	<Attirerecycle ID="142" ItemID="1706437" ItemName="上古神符贰" OutputNum="20"/>
+	<Attirerecycle ID="143" ItemID="1706438" ItemName="上古神符叁" OutputNum="20"/>
+	<Attirerecycle ID="144" ItemID="1706439" ItemName="上古神符肆" OutputNum="20"/>
+	<Attirerecycle ID="145" ItemID="1706440" ItemName="上古神符伍" OutputNum="20"/>
+	<Attirerecycle ID="146" ItemID="1706441" ItemName="上古神符陆" OutputNum="20"/>
+	<Attirerecycle ID="147" ItemID="1706442" ItemName="上古神符柒" OutputNum="20"/>
+	<Attirerecycle ID="148" ItemID="1706443" ItemName="上古神符捌" OutputNum="20"/>
+	<Attirerecycle ID="149" ItemID="1706444" ItemName="上古神符玖" OutputNum="20"/>
+	<Attirerecycle ID="150" ItemID="1706445" ItemName="上古神符拾" OutputNum="20"/>
+	<Attirerecycle ID="151" ItemID="1706468" ItemName="联盟宝藏雷印" OutputNum="20"/>
+	<Attirerecycle ID="152" ItemID="1706469" ItemName="联盟宝藏战印" OutputNum="20"/>
+	<Attirerecycle ID="153" ItemID="1706470" ItemName="联盟宝藏地印" OutputNum="20"/>
+	<Attirerecycle ID="154" ItemID="1706471" ItemName="联盟宝藏魔印" OutputNum="20"/>
+	<Attirerecycle ID="155" ItemID="1706472" ItemName="联盟宝藏瞳印" OutputNum="20"/>
+	<Attirerecycle ID="156" ItemID="1706480" ItemName="月亮碎片" OutputNum="20"/>
+	<Attirerecycle ID="157" ItemID="1706503" ItemName="战神联盟No皮肤活跃度" OutputNum="20"/>
+	<Attirerecycle ID="158" ItemID="1727429" ItemName="火箭模型" OutputNum="20"/>
+	<Attirerecycle ID="159" ItemID="1727737" ItemName="群虫俯首皮肤优惠券" OutputNum="20"/>
+	<Attirerecycle ID="160" ItemID="1727805" ItemName="试炼能量" OutputNum="20"/>
 
 
 </Attirerecycles>

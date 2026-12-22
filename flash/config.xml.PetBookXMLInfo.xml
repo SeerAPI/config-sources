@@ -213,10 +213,10 @@ Desc:    刻印信息  tips的获得途径文字
 
 <Hotspot><!-- 本周热点 -->
 <item intro="全新精灵上线，快来看看吧！">
-      <place type= "0" ID="4974" ImageID= "4974" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <!-- <place type= "0" ID="4971" ImageID= "4971" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
-	  <!-- <place type= "0" ID="4972" ImageID= "4972" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
-	  <!-- <place type= "0" ID="4962" ImageID= "4962" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
+      <place type= "0" ID="4975" ImageID= "4975" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <place type= "0" ID="4976" ImageID= "4976" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <place type= "0" ID="4977" ImageID= "4977" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <place type= "0" ID="4978" ImageID= "4978" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
 	  <!-- <place type= "0" ID="4963" ImageID= "4963" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4806" ImageID= "4806" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4804" ImageID= "4804" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -255,8 +255,8 @@ Desc:    刻印信息  tips的获得途径文字
       <place type= "0" ID="4641" ImageID= "4641" Label= "0"  Redirect="map|module" Go="1679;app/ValleyExpeditionHatchMainPanel"/>-->
 
 
-      <place type= "1" ID="897" monID="3994" ImageID= "1400897" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
-      <place type= "1" ID="898" monID="4853" ImageID= "1400898" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
+      <place type= "1" ID="899" monID="3311" ImageID= "1400899" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
+      <!-- <place type= "1" ID="898" monID="4853" ImageID= "1400898" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "1" ID="894" monID="3613" ImageID= "1400894" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "1" ID="882" monID="4353" ImageID= "1400882" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
       <!-- <place type= "1" ID="847" monID="4911" ImageID= "1400846" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -3959,7 +3959,7 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="3649" DefName="方块公主" Type="光 超能" Height="165" Weight="50" Features="梅花国王和红桃皇后最为珍贵的女儿，从小养成了一副大小姐脾气，刁蛮任性。" mapID="103"/>
 	<Monster ID="3650" DefName="吕洞宾" Type="飞行 神秘" Height="172" Weight="60" Features="八仙之乾金之象——吕洞宾，潇洒风趣，一把纯阳剑走遍天下！" mapID="1"/>
 	<Monster ID="3651" DefName="图加索" Type="机械 龙" Height="235" Weight="130" Features="海盗船长埃斯科瓦的精灵，厚重的机甲外表下是一只狂暴的龙形巨兽，被海盗改造的精灵之一。" mapID="1298" jumptarget="56/3_6" Target="140001"/>
-	<Monster ID="3652" DefName="异星装甲·赛伯斯特" Type="机械 超能" Height="187" Weight="70" Features="X战队之赛伯斯特完全体形态，身上的炮台有着强大的进攻火力，具备丰富的战斗经验！" mapID="1298"/>
+	<Monster ID="3652" DefName="异星装甲·赛伯斯特" Type="机械 超能" Height="187" Weight="70" Features="X战队之赛伯斯特完全体形态，身上的炮台有着强大的进攻火力，具备丰富的战斗经验！" mapID="1298" Target="150163"/>
 	<Monster ID="3653" DefName="德马斯克" Type="神秘" Height="177" Weight="65" Features="光暗之子德马克的超进化形态，拥有强大的虚空之力，一不小心就会被它吸入黑洞中！" mapID="103"/>
 	<Monster ID="3654" DefName="奎因" Type="电 战斗" Height="187" Weight="75" Features="海盗中将巴罗的精灵，浑身被强大的电流覆盖，令人闻风丧胆。" mapID="1298" jumptarget="56/3_6" Target="140001"/>
 	<Monster ID="3655" DefName="鹿宸" Type="冰" Height="170" Weight="55" Features="生活在冰雪王国的雪雾之森里，这里常年被冰雪覆盖，外人不得入内，她似乎在默默守护着什么..."/>
@@ -4351,7 +4351,7 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4047" DefName="德拉蒙德" Type="地面" Height="900" Weight="30" Features="德拉蒙的超进化形态，轰鸣的钻头与贴身的铠甲让它无所不能！" Redirect="alarm" Go="仅限H5端SPT活动获得" jumptarget="56/3_1"/>
 	<Monster ID="4048" DefName="幻境界神" Type="机械 超能" Height="181" Weight="70" Features="幻境界皇的完全体，可以压缩空间产生超巨级能量，瞬间毁灭一切！" Redirect="map|module" Go="1432;app/S31GodOfPhantasmagoriaMainPanel" Target="150160"/>
 	<Monster ID="4049" DefName="狸狸" Type="地面 战斗" Height="900" Weight="30" Features="狸狸是一只可爱的小水狸，抓鱼可是它的拿手本领！"/>
-	<Monster ID="4050" DefName="时空界神" Type="光 次元" Height="176" Weight="54" Features="时空界皇的完全体，于繁星万象间穿梭，于时空寰宇间游弋！" Redirect="map|module" Go="1432;app/S30GodOfTimeAndSpaceMainPanel"/>
+	<Monster ID="4050" DefName="时空界神" Type="光 次元" Height="176" Weight="54" Features="时空界皇的完全体，于繁星万象间穿梭，于时空寰宇间游弋！" Redirect="map|module" Go="1432;app/S30GodOfTimeAndSpaceMainPanel" Target="150164"/>
 	<Monster ID="4051" DefName="TSP" Type="机械" Height="900" Weight="30" Features="金属的肤质散发着冰冷的气息，一款善于突袭的作战机器！" Redirect="map|module" Go="1433;app/MainLineTask_3351"/>
 	<Monster ID="4052" DefName="丹若·花信" Type="火 神秘" Height="900" Weight="30" Features="五月包月精灵，一丛千朵压阑干，翦碎红绡却作团！" Redirect="map" Go="0" Target="295005"/>
 	<Monster ID="4053" DefName="蒂娜" Type="邪灵" Height="900" Weight="30" Features="五月巅峰圣战精灵，淬毒后的魔杖散发着摄魂的迷雾！"/>
@@ -5274,6 +5274,10 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4972" DefName="菲姆梅德" Type="暗影 神秘" Height="185" Weight="66" Features="2026年包月精灵，万象录之《剪接灵魂之人》。他是过去阿派罗尼亚的著名导演，对摄影有着独到的艺术造诣，只可惜没能导演出属于自己的结局。"  Redirect="module" Go="app/FinalActivityPanel" Target="121000"/>
 	<Monster ID="4973" DefName="师澜" Type="自然" Height="189" Weight="62" Features="师澜目前的职责是瓦伊图普的祭司，然而在前代塔普娜在世的时候，他是一名护卫，更早之前，他是海防队的队员。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1044"/>
 	<Monster ID="4974" DefName="髓影·多尔西斯" Type="机械 邪灵" Height="241" Weight="103" Features="多尔西斯被拉卡伊人称为“最强的械灵战士”，它击坠过无数全副武装的瓦卡，也率领械灵侵入过法卡洛亚城。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1048"/>
+	<Monster ID="4975" DefName="腐髑·卡德维尔" Type="机械 战斗" Height="214" Weight="130" Features="卡德维尔与多尔西斯一同诞生，或许可以将它们称之为兄弟。卡德维尔有着厚重的装甲，并使用传送能力令一整支械灵部队神出鬼没。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1053"/>
+	<Monster ID="4976" DefName="神代·魔焰猩猩" Type="远古 火" Height="135" Weight="56" Features="魔焰猩猩在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它焚烧一切污浊！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
+	<Monster ID="4977" DefName="神代·鲁斯王" Type="远古 水" Height="119" Weight="50" Features="鲁斯王在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它淹没一切邪恶！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
+	<Monster ID="4978" DefName="神代·丽莎布布" Type="远古 草" Height="92" Weight="33" Features="丽莎布布在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它摧毁一切障碍！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
 
 	
 	<Monster ID="4995" DefName="镇世神岳·玄武" Type="机械 地面" Height="380" Weight="1500" Features="玄武，帕诺的远古神兽、大地的守护者——他曾以伟岸之躯抵御世间最凶猛的灾厄，碎为戈拉后以钢铁新壳归来，仍在守护帕诺之夜。" Redirect="module" Go="app/FinalActivityPanel" Target="150145"/>
