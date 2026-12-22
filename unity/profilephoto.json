@@ -5746,6 +5746,40 @@
         "type": 3,
         "unavailable": 0,
         "unlocktype": 1
+      },
+      {
+        "checkown": 0,
+        "desc": "通过年费先遣礼包获得",
+        "finishTime": 0,
+        "goto": "",
+        "hide": 0,
+        "icon": 79,
+        "id": 339,
+        "name": "神流绮影",
+        "rarity": 4,
+        "spine": "",
+        "tab": 3,
+        "text": "我是头像",
+        "type": 1,
+        "unavailable": 0,
+        "unlocktype": 1
+      },
+      {
+        "checkown": 0,
+        "desc": "通过年费先遣礼包获得",
+        "finishTime": 0,
+        "goto": "",
+        "hide": 0,
+        "icon": 116,
+        "id": 340,
+        "name": "神流潮冕",
+        "rarity": 4,
+        "spine": "",
+        "tab": 3,
+        "text": "我是头像框",
+        "type": 2,
+        "unavailable": 0,
+        "unlocktype": 1
       }
     ]
   }

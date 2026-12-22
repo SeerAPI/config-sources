@@ -14073,7 +14073,7 @@
           }
         ],
         "id": 783,
-        "jump_target": 0,
+        "jump_target": 114026,
         "mon_id": 3954,
         "type": 8
       },
@@ -14091,7 +14091,7 @@
           }
         ],
         "id": 784,
-        "jump_target": 0,
+        "jump_target": 114026,
         "mon_id": 3739,
         "type": 8
       },
@@ -16146,6 +16146,24 @@
         "jump_target": 114194,
         "mon_id": 4853,
         "type": 3
+      },
+      {
+        "go": "app/FinalActivityPanel",
+        "go_type": "module",
+        "name": "圣光灵皇",
+        "skin_kind": [
+          {
+            "id": 1,
+            "life_time": 0,
+            "skin_type": 0,
+            "type": 2,
+            "year": 0
+          }
+        ],
+        "id": 899,
+        "jump_target": 2,
+        "mon_id": 3311,
+        "type": 0
       }
     ]
   }

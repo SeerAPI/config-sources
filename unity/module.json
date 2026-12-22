@@ -5638,6 +5638,13 @@
     },
     {
       "curr_app_do": 1,
+      "id": 926,
+      "is_full_screen": 1,
+      "module_name": "seberst",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
       "id": 1021,
       "is_full_screen": 1,
       "module_name": "zuma",
@@ -7160,6 +7167,69 @@
       "id": 1349,
       "is_full_screen": 1,
       "module_name": "soulGuideToSeaEntryPanel",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1350,
+      "is_full_screen": 1,
+      "module_name": "getskjsmain",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1351,
+      "is_full_screen": 1,
+      "module_name": "cardNumberGameEntry",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1352,
+      "is_full_screen": 1,
+      "module_name": "saierjumpActivity",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1353,
+      "is_full_screen": 1,
+      "module_name": "elfTrialGame",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1354,
+      "is_full_screen": 1,
+      "module_name": "preliminaryGiftOf2027MainPanel",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1355,
+      "is_full_screen": 1,
+      "module_name": "gethdjsmain",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1356,
+      "is_full_screen": 0,
+      "module_name": "yearvip2027Alert",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1357,
+      "is_full_screen": 1,
+      "module_name": "yearvip2027",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1358,
+      "is_full_screen": 1,
+      "module_name": "yearvip2027PV",
       "res_config": []
     }
   ]
