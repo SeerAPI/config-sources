@@ -2,6 +2,38 @@
   "unbind_activity": {
     "unbindmintinfo": [
       {
+        "mintmark_id": 42734,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42735,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42736,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42737,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42738,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42739,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42740,
+        "need_consume_num": 168
+      },
+      {
+        "mintmark_id": 42741,
+        "need_consume_num": 168
+      },
+      {
         "mintmark_id": 42716,
         "need_consume_num": 348
       },
@@ -163,6 +195,10 @@
       },
       {
         "mintmark_id": 42714,
+        "need_consume_num": 348
+      },
+      {
+        "mintmark_id": 42742,
         "need_consume_num": 348
       },
       {
@@ -1092,6 +1128,14 @@
       {
         "mintmark_id": 42703,
         "need_consume_num": 318
+      },
+      {
+        "mintmark_id": 42729,
+        "need_consume_num": 318
+      },
+      {
+        "mintmark_id": 42744,
+        "need_consume_num": 288
       },
       {
         "mintmark_id": 40856,

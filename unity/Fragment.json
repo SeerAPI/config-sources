@@ -8624,6 +8624,20 @@
         "rarity": 2,
         "effect_id": 2177,
         "show": 1
+      },
+      {
+        "id": 2400621,
+        "monster_id": 4979,
+        "move_id": 38691,
+        "moves_consume": 108,
+        "needmon_id": 0,
+        "new_se_idx": 6484,
+        "new_se_consume": 270,
+        "pet_consume": 540,
+        "pet_limit": 1,
+        "rarity": 3,
+        "effect_id": 2181,
+        "show": 1
       }
     ]
   }

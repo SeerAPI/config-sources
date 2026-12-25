@@ -7231,6 +7231,27 @@
       "is_full_screen": 1,
       "module_name": "yearvip2027PV",
       "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1359,
+      "is_full_screen": 1,
+      "module_name": "padoruGameEntry",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1360,
+      "is_full_screen": 1,
+      "module_name": "deerBellSignInMain",
+      "res_config": []
+    },
+    {
+      "curr_app_do": 1,
+      "id": 1361,
+      "is_full_screen": 1,
+      "module_name": "christmasSkinSellPanel2026",
+      "res_config": []
     }
   ]
 }

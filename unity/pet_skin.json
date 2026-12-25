@@ -14883,7 +14883,7 @@
           }
         ],
         "id": 828,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 3586,
         "type": 3
       },
@@ -14901,7 +14901,7 @@
           }
         ],
         "id": 829,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 4358,
         "type": 3
       },
@@ -14919,7 +14919,7 @@
           }
         ],
         "id": 830,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 3886,
         "type": 3
       },
@@ -14937,7 +14937,7 @@
           }
         ],
         "id": 831,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 4629,
         "type": 3
       },
@@ -15099,7 +15099,7 @@
           }
         ],
         "id": 840,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 4911,
         "type": 3
       },
@@ -15153,7 +15153,7 @@
           }
         ],
         "id": 843,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 3940,
         "type": 3
       },
@@ -15243,7 +15243,7 @@
           }
         ],
         "id": 848,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 4915,
         "type": 3
       },
@@ -15261,7 +15261,7 @@
           }
         ],
         "id": 849,
-        "jump_target": 114195,
+        "jump_target": 0,
         "mon_id": 4908,
         "type": 3
       },
@@ -16164,6 +16164,24 @@
         "jump_target": 2,
         "mon_id": 3311,
         "type": 0
+      },
+      {
+        "go": "app/FinalActivityPanel",
+        "go_type": "module",
+        "name": "织夜寻鹿·索杰德尔",
+        "skin_kind": [
+          {
+            "id": 1,
+            "life_time": 0,
+            "skin_type": 11,
+            "type": 2,
+            "year": 0
+          }
+        ],
+        "id": 900,
+        "jump_target": 114196,
+        "mon_id": 4599,
+        "type": 8
       }
     ]
   }
