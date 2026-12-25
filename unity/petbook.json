@@ -1414,8 +1414,8 @@
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4975,
-            "image_id": 4975,
+            "id": 4979,
+            "image_id": 4979,
             "label": 0,
             "mon_id": 0,
             "type": 0
@@ -1425,8 +1425,8 @@
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4976,
-            "image_id": 4976,
+            "id": 4980,
+            "image_id": 4980,
             "label": 0,
             "mon_id": 0,
             "type": 0
@@ -1436,32 +1436,10 @@
             "go": "app/FinalActivityPanel",
             "redirect": "module",
             "mintmark": [],
-            "id": 4977,
-            "image_id": 4977,
+            "id": 900,
+            "image_id": 1400900,
             "label": 0,
-            "mon_id": 0,
-            "type": 0
-          },
-          {
-            "desc": "",
-            "go": "app/FinalActivityPanel",
-            "redirect": "module",
-            "mintmark": [],
-            "id": 4978,
-            "image_id": 4978,
-            "label": 0,
-            "mon_id": 0,
-            "type": 0
-          },
-          {
-            "desc": "",
-            "go": "app/FinalActivityPanel",
-            "redirect": "module",
-            "mintmark": [],
-            "id": 899,
-            "image_id": 1400899,
-            "label": 0,
-            "mon_id": 3311,
+            "mon_id": 4599,
             "type": 1
           }
         ]
@@ -25723,7 +25701,7 @@
       {
         "def_name": "混沌界神",
         "features": "混沌界王的完全体形态，虽然一时被带有邪恶混沌之力的机械芯片所困，但索性这股力量并未侵蚀其精神，被幻境界神所救~",
-        "target": "",
+        "target": "150165",
         "id": 4075
       },
       {
@@ -31131,6 +31109,18 @@
         "features": "丽莎布布在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它摧毁一切障碍！",
         "target": "520015",
         "id": 4978
+      },
+      {
+        "def_name": "汐洛",
+        "features": "汐洛是神流的母亲，同样也是前代塔普娜。曾经，汐洛驱使她的究极精灵格芙兰与战友们一同冒险，如今，她的灵魂沉睡于神之遗骸。",
+        "target": "153201/1054",
+        "id": 4979
+      },
+      {
+        "def_name": "帕多露",
+        "features": "帕多露尤其喜欢热闹的节日，为了今年奏响的这枚圣诞礼炮她可准备了好久！",
+        "target": "114197",
+        "id": 4980
       },
       {
         "def_name": "镇世神岳·玄武",

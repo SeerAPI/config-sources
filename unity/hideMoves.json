@@ -13640,6 +13640,18 @@
         "pet_id": 4978
       },
       {
+        "move_id": 38691,
+        "move_name1": "拉卡伊",
+        "move_name2": "希冀",
+        "pet_id": 4979
+      },
+      {
+        "move_id": 38694,
+        "move_name1": "圣临",
+        "move_name2": "之日",
+        "pet_id": 4980
+      },
+      {
         "move_id": 31143,
         "move_name1": "神灵",
         "move_name2": "救世光",

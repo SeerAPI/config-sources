@@ -4111,7 +4111,7 @@
       "name": "ChristmasSkinSell",
       "redbadge": 489,
       "signType": 0,
-      "sorting": 4,
+      "sorting": 6,
       "type": 1
     },
     {
@@ -4293,12 +4293,12 @@
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 268,
-      "isShow": 0,
-      "labelName": "特性晶片更新",
+      "isShow": 1,
+      "labelName": "特性晶片上新",
       "name": "attributeGenerationChipCenter",
-      "redbadge": 342017,
+      "redbadge": 342030,
       "signType": 0,
-      "sorting": 40,
+      "sorting": 5,
       "type": 1
     },
     {
@@ -10741,7 +10741,7 @@
       "name": "mhwtLegendSkin",
       "redbadge": 486,
       "signType": 0,
-      "sorting": 6,
+      "sorting": 9,
       "type": 1
     },
     {
@@ -10826,7 +10826,7 @@
       "name": "elfTrialCover",
       "redbadge": 488,
       "signType": 0,
-      "sorting": 5,
+      "sorting": 8,
       "type": 1
     },
     {
@@ -10838,7 +10838,7 @@
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 659,
-      "isShow": 1,
+      "isShow": 0,
       "labelName": "异星装甲·赛伯斯特",
       "name": "SeberstMega",
       "redbadge": 0,
@@ -10877,7 +10877,7 @@
       "name": "preliminaryGiftOf2027EntryPanel",
       "redbadge": 490,
       "signType": 0,
-      "sorting": 3,
+      "sorting": 7,
       "type": 1
     },
     {
@@ -10889,7 +10889,7 @@
       "helptips": 0,
       "iOSreviewshow": 1,
       "id": 662,
-      "isShow": 1,
+      "isShow": 0,
       "labelName": "时空界神",
       "name": "getskjscenter",
       "redbadge": 0,
@@ -10913,6 +10913,91 @@
       "signType": 0,
       "sorting": 5,
       "type": 9
+    },
+    {
+      "Go": 1341,
+      "args": "",
+      "beginning": "2026_12_25 10:00:00",
+      "channel": 0,
+      "ending": "2027_01_22 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 664,
+      "isShow": 1,
+      "labelName": "瑚中之剑",
+      "name": "swordcoralActivity",
+      "redbadge": 494,
+      "signType": 0,
+      "sorting": 1,
+      "type": 1
+    },
+    {
+      "Go": 445,
+      "args": "Assets/Game/UI/gethdjscenter/gethdjscenter.prefab",
+      "beginning": "",
+      "channel": 0,
+      "ending": "",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 665,
+      "isShow": 1,
+      "labelName": "混沌界神",
+      "name": "gethdjscenter",
+      "redbadge": 0,
+      "signType": 0,
+      "sorting": 13,
+      "type": 1
+    },
+    {
+      "Go": 1360,
+      "args": "",
+      "beginning": "2026_12_25 10:00:00",
+      "channel": 0,
+      "ending": "2026_12_31 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 666,
+      "isShow": 1,
+      "labelName": "鹿铃好礼",
+      "name": "deerBellSignInMainPanel",
+      "redbadge": 495,
+      "signType": 0,
+      "sorting": 3,
+      "type": 1
+    },
+    {
+      "Go": 1361,
+      "args": "",
+      "beginning": "2026_12_25 10:00:00",
+      "channel": 0,
+      "ending": "2027_01_08 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 667,
+      "isShow": 1,
+      "labelName": "织夜寻鹿",
+      "name": "christmasSkinSellPanel2026",
+      "redbadge": 496,
+      "signType": 0,
+      "sorting": 4,
+      "type": 1
+    },
+    {
+      "Go": 1359,
+      "args": "",
+      "beginning": "2026_12_25 10:00:00",
+      "channel": 0,
+      "ending": "2026_12_31 10:00:00",
+      "helptips": 0,
+      "iOSreviewshow": 1,
+      "id": 668,
+      "isShow": 1,
+      "labelName": "圣诞礼炮",
+      "name": "padoruGameEntry",
+      "redbadge": 497,
+      "signType": 0,
+      "sorting": 2,
+      "type": 1
     }
   ]
 }

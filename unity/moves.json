@@ -552857,6 +552857,149 @@
         {
           "accuracy": 95,
           "atk_num": 0,
+          "atk_type": 3,
+          "category": 4,
+          "crit_rate": 0,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 29548,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "遗声留怀",
+          "power": 0,
+          "priority": 0,
+          "side_effect": [
+            191,
+            2533,
+            775,
+            2102
+          ],
+          "side_effect_arg": [
+            4,
+            100,
+            8,
+            2,
+            3,
+            300,
+            3,
+            100,
+            1
+          ],
+          "soercemove": 0,
+          "type": 8,
+          "info": "开始免疫并反弹异常状态了；令对手睡眠了；受到伤害过大则恢复自身全部体力；开始附加弱化类异常状态",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
+          "atk_type": 3,
+          "category": 4,
+          "crit_rate": 0,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 29549,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "忆梦垂丝",
+          "power": 0,
+          "priority": 0,
+          "side_effect": [
+            962,
+            707,
+            1926,
+            843
+          ],
+          "side_effect_arg": [
+            1,
+            4,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "soercemove": 0,
+          "type": 8,
+          "info": "全属性都提升了，自身不处于能力提升状态时提升效果翻倍；开始慢慢恢复自身体力了，自身体力低于1/2时恢复效果翻倍；自身攻击将无视对手攻击免疫效果；出手变得更快了",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
+          "atk_type": 3,
+          "category": 4,
+          "crit_rate": 0,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 29550,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "神谕之雪",
+          "power": 0,
+          "priority": 0,
+          "side_effect": [
+            48,
+            152,
+            1290
+          ],
+          "side_effect_arg": [
+            3,
+            3,
+            50,
+            15,
+            3,
+            3
+          ],
+          "soercemove": 0,
+          "type": 8,
+          "info": "抵抗异常状态的能力提升了；对手使用属性技能则有概率被冰封；开始恢复体力并造成等量固伤了",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
+          "atk_type": 3,
+          "category": 4,
+          "crit_rate": 0,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 29551,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "雪花圆舞",
+          "power": 0,
+          "priority": 0,
+          "side_effect": [
+            4,
+            4,
+            695,
+            843
+          ],
+          "side_effect_arg": [
+            0,
+            100,
+            2,
+            4,
+            100,
+            1,
+            3,
+            30,
+            2,
+            1
+          ],
+          "soercemove": 0,
+          "type": 8,
+          "info": "攻击提升了很多；速度提升了；有概率使对手的属性技能失效；出手变得更快了",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
           "atk_type": 0,
           "category": 1,
           "crit_rate": 1,
@@ -803063,6 +803206,199 @@
           "ordinary": 0
         },
         {
+          "accuracy": 97,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 2,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38689,
+          "max_pp": 20,
+          "mon_id": 0,
+          "must_hit": 0,
+          "name": "过隙",
+          "power": 85,
+          "priority": 3,
+          "side_effect": [
+            948,
+            712,
+            719,
+            1128
+          ],
+          "side_effect_arg": [
+            40,
+            2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            100,
+            28,
+            1
+          ],
+          "soercemove": 0,
+          "type": 71,
+          "info": "",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 97,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 2,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38690,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "孤途泡影",
+          "power": 150,
+          "priority": 0,
+          "side_effect": [
+            881,
+            1192,
+            1881,
+            920
+          ],
+          "side_effect_arg": [
+            50
+          ],
+          "soercemove": 0,
+          "type": 71,
+          "info": "",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 2,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38691,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "拉卡伊希冀",
+          "power": 160,
+          "priority": 0,
+          "side_effect": [
+            2299,
+            663,
+            469,
+            1718
+          ],
+          "side_effect_arg": [
+            3,
+            100,
+            10,
+            3,
+            100,
+            30,
+            50,
+            50
+          ],
+          "soercemove": 0,
+          "type": 71,
+          "info": "",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 97,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 1,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38692,
+          "max_pp": 20,
+          "mon_id": 0,
+          "must_hit": 0,
+          "name": "秘制拐杖",
+          "power": 85,
+          "priority": 2,
+          "side_effect": [
+            948,
+            553
+          ],
+          "side_effect_arg": [
+            5,
+            50,
+            15
+          ],
+          "soercemove": 0,
+          "type": 46,
+          "info": "",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 97,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 1,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38693,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 0,
+          "name": "静夜思甜",
+          "power": 150,
+          "priority": 0,
+          "side_effect": [
+            77,
+            677
+          ],
+          "side_effect_arg": [
+            3,
+            300,
+            3
+          ],
+          "soercemove": 0,
+          "type": 46,
+          "info": "",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 95,
+          "atk_num": 0,
+          "atk_type": 0,
+          "category": 1,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 38694,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 1,
+          "name": "圣临之日",
+          "power": 160,
+          "priority": 0,
+          "side_effect": [
+            959,
+            997,
+            582
+          ],
+          "side_effect_arg": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "soercemove": 0,
+          "type": 46,
+          "info": "",
+          "ordinary": 0
+        },
+        {
           "accuracy": 100,
           "atk_num": 0,
           "atk_type": 3,
@@ -803078,14 +803414,39 @@
           "power": 0,
           "priority": 0,
           "side_effect": [
-            43
+            2640
           ],
-          "side_effect_arg": [
-            2
-          ],
+          "side_effect_arg": [],
           "soercemove": 0,
           "type": 221,
           "info": "恢复自身一定体力",
+          "ordinary": 0
+        },
+        {
+          "accuracy": 100,
+          "atk_num": 0,
+          "atk_type": 3,
+          "category": 1,
+          "crit_rate": 1,
+          "friend_side_effect": [],
+          "friend_side_effect_arg": [],
+          "id": 40002,
+          "max_pp": 5,
+          "mon_id": 0,
+          "must_hit": 0,
+          "name": "测试技能0",
+          "power": 85,
+          "priority": 3,
+          "side_effect": [
+            2641
+          ],
+          "side_effect_arg": [
+            15,
+            1
+          ],
+          "soercemove": 0,
+          "type": 221,
+          "info": " ",
           "ordinary": 0
         },
         {
@@ -803104,11 +803465,13 @@
           "power": 85,
           "priority": 3,
           "side_effect": [
-            2528
+            2642
           ],
           "side_effect_arg": [
-            1,
-            100
+            4,
+            100,
+            27,
+            1
           ],
           "soercemove": 0,
           "type": 221,
@@ -803131,7 +803494,7 @@
           "power": 85,
           "priority": 3,
           "side_effect": [
-            2529
+            2643
           ],
           "side_effect_arg": [
             3,
@@ -803158,11 +803521,14 @@
           "power": 85,
           "priority": 3,
           "side_effect": [
-            2530
+            2644
           ],
           "side_effect_arg": [
-            100,
-            0
+            4,
+            3,
+            2,
+            2,
+            100
           ],
           "soercemove": 0,
           "type": 13,
@@ -803185,11 +803551,10 @@
           "power": 0,
           "priority": 0,
           "side_effect": [
-            2532
+            2645
           ],
           "side_effect_arg": [
-            1,
-            1,
+            100,
             50
           ],
           "soercemove": 0,
@@ -803213,13 +803578,9 @@
           "power": 120,
           "priority": 0,
           "side_effect": [
-            2533
+            2646
           ],
-          "side_effect_arg": [
-            100,
-            0,
-            2
-          ],
+          "side_effect_arg": [],
           "soercemove": 0,
           "type": 12,
           "info": "",
@@ -803241,12 +803602,12 @@
           "power": 120,
           "priority": 0,
           "side_effect": [
-            2471
+            2647
           ],
           "side_effect_arg": [
             100,
-            41,
-            41
+            2,
+            22
           ],
           "soercemove": 0,
           "type": 221,
@@ -803269,10 +803630,11 @@
           "power": 1,
           "priority": 3,
           "side_effect": [
-            2201
+            2648
           ],
           "side_effect_arg": [
-            60
+            50,
+            1
           ],
           "soercemove": 0,
           "type": 8,
@@ -803295,11 +803657,9 @@
           "power": 1,
           "priority": 0,
           "side_effect": [
-            2202
+            2649
           ],
-          "side_effect_arg": [
-            4
-          ],
+          "side_effect_arg": [],
           "soercemove": 0,
           "type": 8,
           "info": "",
@@ -803321,7 +803681,7 @@
           "power": 0,
           "priority": 0,
           "side_effect": [
-            2203
+            2650
           ],
           "side_effect_arg": [],
           "soercemove": 0,
@@ -803342,12 +803702,15 @@
           "mon_id": 0,
           "must_hit": 0,
           "name": "4",
-          "power": 0,
+          "power": 120,
           "priority": 0,
           "side_effect": [
-            2152
+            2651
           ],
-          "side_effect_arg": [],
+          "side_effect_arg": [
+            1,
+            30
+          ],
           "soercemove": 0,
           "type": 31,
           "info": "",
@@ -803366,10 +803729,10 @@
           "mon_id": 0,
           "must_hit": 1,
           "name": "5",
-          "power": 0,
+          "power": 120,
           "priority": 0,
           "side_effect": [
-            2153
+            2652
           ],
           "side_effect_arg": [],
           "soercemove": 0,

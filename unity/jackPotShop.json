@@ -199,10 +199,10 @@
         },
         {
           "commodity": "",
-          "petinfo": "4223_5712_35093_42028",
-          "product_name": "堕落炮魂",
+          "petinfo": "3981_0_33886_0",
+          "product_name": "圣诞哈姆",
           "product_id": [
-            4223,
+            3981,
             34174,
             5566,
             41817
@@ -213,15 +213,15 @@
           "forever": 408401,
           "id": 10002,
           "opentime": 1791734400,
-          "product_price": 30,
+          "product_price": 10,
           "shopkind": 1
         },
         {
           "commodity": "",
-          "petinfo": "4349_5842_35765_42178",
-          "product_name": "沃罗科",
+          "petinfo": "3294_2504_30395_40826",
+          "product_name": "圣诞雪姬",
           "product_id": [
-            4349,
+            3294,
             34174,
             5566,
             41817
@@ -232,7 +232,7 @@
           "forever": 408402,
           "id": 10003,
           "opentime": 1791734400,
-          "product_price": 30,
+          "product_price": 15,
           "shopkind": 1
         },
         {
@@ -244,7 +244,7 @@
             3549
           ],
           "batch": 20,
-          "endtime": 1798732799,
+          "endtime": 1840377599,
           "exchange_id": 13732,
           "forever": 0,
           "id": 20238,
@@ -261,7 +261,7 @@
             3476
           ],
           "batch": 20,
-          "endtime": 1798732799,
+          "endtime": 1840377599,
           "exchange_id": 13733,
           "forever": 0,
           "id": 20239,
@@ -278,7 +278,7 @@
             3580
           ],
           "batch": 20,
-          "endtime": 1798732799,
+          "endtime": 1840377599,
           "exchange_id": 13735,
           "forever": 0,
           "id": 20241,
@@ -295,7 +295,7 @@
             3540
           ],
           "batch": 20,
-          "endtime": 1798732799,
+          "endtime": 1840377599,
           "exchange_id": 13729,
           "forever": 0,
           "id": 20242,
@@ -848,9 +848,9 @@
           "shopkind": 5
         }
       ],
-      "endday": "12/31",
-      "endtime": "2026/12/31",
-      "openday": "11/27"
+      "endday": "02/04",
+      "endtime": "2027/02/04",
+      "openday": "12/25"
     }
   }
 }
