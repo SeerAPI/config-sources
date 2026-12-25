@@ -213,6 +213,9 @@
 		<Item ID="300848" Name="雷伊专属体力上限药剂"/>
 		<Item ID="300874" Name="基础体力上限提升药剂"/>
 		<Item ID="300903" Name="汉堡王能量罐头"/>		
+		<Item ID="301063" Name="绒结绯红果" />
+		<Item ID="301064" Name="绣边墨绿果" />
+		<Item ID="301065" Name="织锦鎏金果" />
 	</list>
 	<list name="特性" type="15">
 		<Item ID="300052" Name="融合精灵特性重组剂" />

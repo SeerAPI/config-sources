@@ -213,10 +213,10 @@ Desc:    刻印信息  tips的获得途径文字
 
 <Hotspot><!-- 本周热点 -->
 <item intro="全新精灵上线，快来看看吧！">
-      <place type= "0" ID="4975" ImageID= "4975" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <place type= "0" ID="4976" ImageID= "4976" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <place type= "0" ID="4977" ImageID= "4977" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
-	  <place type= "0" ID="4978" ImageID= "4978" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+      <place type= "0" ID="4979" ImageID= "4979" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <place type= "0" ID="4980" ImageID= "4980" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/>
+	  <!-- <place type= "0" ID="4977" ImageID= "4977" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
+	  <!-- <place type= "0" ID="4978" ImageID= "4978" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4963" ImageID= "4963" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4806" ImageID= "4806" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "0" ID="4804" ImageID= "4804" Label= "0"  Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -255,7 +255,7 @@ Desc:    刻印信息  tips的获得途径文字
       <place type= "0" ID="4641" ImageID= "4641" Label= "0"  Redirect="map|module" Go="1679;app/ValleyExpeditionHatchMainPanel"/>-->
 
 
-      <place type= "1" ID="899" monID="3311" ImageID= "1400899" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
+      <place type= "1" ID="900" monID="4599" ImageID= "1400900" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/>
       <!-- <place type= "1" ID="898" monID="4853" ImageID= "1400898" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "1" ID="894" monID="3613" ImageID= "1400894" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
 	  <!-- <place type= "1" ID="882" monID="4353" ImageID= "1400882" Label= "0" Redirect="module" Go="app/FinalActivityPanel"/> -->
@@ -4376,7 +4376,7 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4072" DefName="环·龙裔" Type="机械 龙" Height="200" Weight="70" Features="核心充能光耀绽放，永恒龙裔强势降临！" Redirect="map" Go="1441"/>
 	<Monster ID="4073" DefName="卡巴咔吧" Type="神秘" Height="100" Weight="20" Features="每当夜幕降临的时刻，迷雾之森里都会传出一阵迷幻的音乐，那是节奏狂魔在弹奏~" Redirect="map" Go="1"/>
 	<Monster ID="4074" DefName="贝基拉" Type="电 次元" Height="400" Weight="200" Features="来自异次元的恐怖凶兽，全身布满电流，可以轻易的将其转化为电球进行最强力的攻击！" Redirect="map" Go="103"/>
-	<Monster ID="4075" DefName="混沌界神" Type="混沌 远古" Height="200" Weight="70" Features="混沌界王的完全体形态，虽然一时被带有邪恶混沌之力的机械芯片所困，但索性这股力量并未侵蚀其精神，被幻境界神所救~" Redirect="map" Go="1442"/>
+	<Monster ID="4075" DefName="混沌界神" Type="混沌 远古" Height="200" Weight="70" Features="混沌界王的完全体形态，虽然一时被带有邪恶混沌之力的机械芯片所困，但索性这股力量并未侵蚀其精神，被幻境界神所救~" Redirect="map" Go="1442" Target="150165"/>
 	<Monster ID="4076" DefName="甜甜粽" Type="远古 草" Height="50" Weight="2" Features="自上古时期，甜甜粽和咸咸粽的战争就开始了！甜甜粽坚信自己会胜利！" Redirect="map" Go="1"/>
 	<Monster ID="4077" DefName="咸咸粽" Type="远古 草" Height="50" Weight="2" Features="自上古时期，甜甜粽和咸咸粽的战争就开始了！咸咸粽坚信自己会胜利！" Redirect="map" Go="1"/>
 	<Monster ID="4078" DefName="喋血·哀影疾风" Type="混沌 飞行" Height="190" Weight="80" Features="黯夜风起魅影再临，喋血狂袭黑暗笼罩，哀影疾风终于展现出了真正的实力！" Redirect="map|module" Go="1443;app/S40AiYingJiFengMainPanel"/>
@@ -5278,6 +5278,8 @@ Desc:    刻印信息  tips的获得途径文字
 	<Monster ID="4976" DefName="神代·魔焰猩猩" Type="远古 火" Height="135" Weight="56" Features="魔焰猩猩在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它焚烧一切污浊！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
 	<Monster ID="4977" DefName="神代·鲁斯王" Type="远古 水" Height="119" Weight="50" Features="鲁斯王在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它淹没一切邪恶！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
 	<Monster ID="4978" DefName="神代·丽莎布布" Type="远古 草" Height="92" Weight="33" Features="丽莎布布在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它摧毁一切障碍！"  Redirect="module" Go="app/FinalActivityPanel" Target="520015"/>
+	<Monster ID="4979" DefName="汐洛" Type="远古 神秘" Height="172" Weight="51" Features="汐洛是神流的母亲，同样也是前代塔普娜。曾经，汐洛驱使她的究极精灵格芙兰与战友们一同冒险，如今，她的灵魂沉睡于神之遗骸。"  Redirect="module" Go="app/FinalActivityPanel" Target="153201/1054"/>
+	<Monster ID="4980" DefName="帕多露" Type="冰 超能" Height="142" Weight="40" Features="帕多露尤其喜欢热闹的节日，为了今年奏响的这枚圣诞礼炮她可准备了好久！"  Redirect="module" Go="app/FinalActivityPanel" Target="114197"/>
 
 	
 	<Monster ID="4995" DefName="镇世神岳·玄武" Type="机械 地面" Height="380" Weight="1500" Features="玄武，帕诺的远古神兽、大地的守护者——他曾以伟岸之躯抵御世间最凶猛的灾厄，碎为戈拉后以钢铁新壳归来，仍在守护帕诺之夜。" Redirect="module" Go="app/FinalActivityPanel" Target="150145"/>

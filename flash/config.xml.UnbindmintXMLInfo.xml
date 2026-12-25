@@ -11,6 +11,16 @@
 <Root>
 	<UnbindActivity CurStage="1" >
 
+		<!--以下为圣光系列-->
+        <Unbindmintinfo MintmarkID="42734" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42735" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42736" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42737" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42738" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42739" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42740" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42741" NeedConsumeID="1724169" NeedConsumeNum="168" NewMsglogId=""/>
+
 		<!--以下为铠甲勇士系列-->
         <Unbindmintinfo MintmarkID="42716" NeedConsumeID="1724169" NeedConsumeNum="348" NewMsglogId=""/>
         <Unbindmintinfo MintmarkID="42717" NeedConsumeID="1724169" NeedConsumeNum="348" NewMsglogId=""/>
@@ -65,6 +75,7 @@
         <Unbindmintinfo MintmarkID="42611" NeedConsumeID="1724169" NeedConsumeNum="278" NewMsglogId="2511060203"/>
         <Unbindmintinfo MintmarkID="45075" NeedConsumeID="1724169" NeedConsumeNum="278" NewMsglogId=""/>
         <Unbindmintinfo MintmarkID="42714" NeedConsumeID="1724169" NeedConsumeNum="348" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42742" NeedConsumeID="1724169" NeedConsumeNum="348" NewMsglogId=""/>
 
 		<!--以下为和平星系列-->
         <Unbindmintinfo MintmarkID="42595" NeedConsumeID="1724169" NeedConsumeNum="298" NewMsglogId="2511060204"/>
@@ -337,6 +348,8 @@
         <Unbindmintinfo MintmarkID="42701" NeedConsumeID="1724169" NeedConsumeNum="318" NewMsglogId=""/>
         <Unbindmintinfo MintmarkID="42702" NeedConsumeID="1724169" NeedConsumeNum="318" NewMsglogId=""/>
         <Unbindmintinfo MintmarkID="42703" NeedConsumeID="1724169" NeedConsumeNum="318" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42729" NeedConsumeID="1724169" NeedConsumeNum="318" NewMsglogId=""/>
+        <Unbindmintinfo MintmarkID="42744" NeedConsumeID="1724169" NeedConsumeNum="288" NewMsglogId=""/>
 
 
 

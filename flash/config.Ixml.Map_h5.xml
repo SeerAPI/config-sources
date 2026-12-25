@@ -726,4 +726,5 @@
 	<item id="2181" name="阿尔法星溶洞" notes="剧情场景" Ename="Destination Reached" pic="2181" sound="BGM_851" PlayerXYZ="225,400" MapRatio="1" />
 	<item id="2182" name="阿尔法星溶洞" notes="真实场景" Ename="Destination Reached" pic="2182" sound="BGM_851" GroupID="20106" PlayerXYZ="225,400" MapRatio="1" />
 	<item id="2183" name="塞西利亚花海" notes="真实场景" Ename="Destination Reached" pic="2183" sound="BGM_852" GroupID="20108" PlayerXYZ="220,400" NPCID="306" NPCScale="0.45" NPCXYZ="500,330" MapRatio="1" />
+	<item id="2184" name="场景占位" notes="真实场景" Ename="Destination Reached" pic="2184" sound="rakai_03_bgm" PlayerXYZ="530,400" MapRatio="1" />
 </root>
