@@ -15604,6 +15604,9 @@ eg:
 	
 	<Map ID="2183" Name="塞西利亚花海" InitX="580" InitY="440">
     </Map>
+	
+	<Map ID="2184" Name="场景占位" InitX="580" InitY="440">
+    </Map>
 
 
 
@@ -18617,6 +18620,6 @@ eg:
 		<DefaultMap ID="3" RandMaps="1224" Desc="新手登录场景"/>
 	</DefaultMaps>
 	<VersionNumber>
-		<Version ID="20261218" Desc="每次发版需同步更新版本号"/>
+		<Version ID="20261225" Desc="每次发版需同步更新版本号"/>
 	</VersionNumber>
 </Maps>

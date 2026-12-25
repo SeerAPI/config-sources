@@ -910,6 +910,7 @@
 				<Rule ID="18" Threshold="18" AchievementPoint="10" icon="1" achName="王座守卫" proicon="1513" SpeNameBonus="602" title="王座守卫" Desc="通关S-王座守卫·古亚尼斯【地狱难度】关卡获得" titleColor="0xFFFFFF"/>
 				<Rule ID="19" Threshold="19" AchievementPoint="10" icon="1" achName="隐秘之翼" proicon="1525" SpeNameBonus="609" title="隐秘之翼" Desc="通关S-维德弗尼尔【地狱难度】关卡获得" titleColor="0xFFFFFF"/>
 				<Rule ID="20" Threshold="20" AchievementPoint="10" icon="1" achName="无心空骸" proicon="1538" SpeNameBonus="614" title="无心空骸" Desc="通关S-髓影·多尔西斯【地狱难度】关卡获得" titleColor="0xFFFFFF"/>
+				<Rule ID="21" Threshold="21" AchievementPoint="10" icon="1" achName="因果溯源" proicon="1540" SpeNameBonus="616" title="因果溯源" Desc="通关S-汐洛【地狱难度】关卡获得" titleColor="0xFFFFFF"/>
 			</Branch>
 			
 			<Branch ID="169" Desc="高难挑战系列" > 

@@ -444,7 +444,7 @@
 	<item id="432" kind="5" kinddes="使用技能后" desc="位于技能伤害结算之后的下一个时点" monster="0"/>
 	<item id="433" kind="4" kinddes="技能无效" desc="无效的技能不会计为命中、取消技能原本的伤害值、无法触发命中效果" monster="0"/>
 	<item id="434" kind="4" kinddes="吸取" desc="吸取行为作用于能力提升状态场合，会使吸取效果的发起者获得目标精灵的能力提升等级，以此法使对手的能力提升消失或自身获得能力提升即判定为吸取成功；无法进行能力提升的发起者无法进行吸取" monster="0"/>
-	<item id="435" kind="4" kinddes="致死攻击伤害" desc="高于受到此伤害前精灵体力值的攻击伤害" monster="0"/>
+	<item id="435" kind="4" kinddes="致死攻击伤害" desc="不低于受到此伤害前精灵体力值的攻击伤害" monster="0"/>
 	<item id="436" kind="1" kinddes="光之惩戒形态" desc="自身所有技能先制+1，免疫能力下降状态，攻击技能伤害计算时克制倍数至少为2" monster="3577"/>
 	<item id="437" kind="5" kinddes="攻击结束时" desc="即精灵以攻击技能进行行动的行动结束时，位于行动后之后" monster="0"/>
 	<item id="438" kind="1" kinddes="覆宙星回" desc="附加120点神秘•轮回系伤害并令星盘回返1个刻度" monster="4677"/>
